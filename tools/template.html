@@ -1,14 +1,17 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<script>(function(){var t=localStorage.getItem('flev-theme')||'auto';var d=t==='dark'||(t==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.dataset.theme=d?'dark':'light';document.documentElement.dataset.themePref=t;})();</script>
 <title>FL Homes — Scorecard</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
-:root{--ink:#17202a;--mut:#5b6b7a;--line:#d9e1e8;--bg:#f7f9fb;--card:#fff}
+:root{--ink:#17202a;--mut:#5b6b7a;--line:#d9e1e8;--bg:#f7f9fb;--card:#fff;--area:#eef3f7;--link:#0b62c4;color-scheme:light}
+html[data-theme="dark"]{--ink:#e8eef4;--mut:#9fb0bf;--line:#2c3a46;--bg:#10161c;--card:#1a232c;--area:#22303c;--link:#6db3f2;color-scheme:dark}
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,system-ui,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
 header{padding:14px 16px 4px}h1{font-size:20px;margin:0}.sub{color:var(--mut);font-size:12.5px;margin-top:2px}
 .tabs,.filters{display:flex;gap:8px;padding:8px 12px;flex-wrap:wrap;align-items:center}
-.tabs button,.filters select{padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:13.5px}
+.tabs button,.filters select{padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font-size:13.5px}
 .tabs button.on{background:var(--ink);color:#fff}
 .filters label{font-size:12px;color:var(--mut)}
 #count{font-size:12.5px;color:var(--mut);padding:0 16px 6px}
@@ -35,7 +38,7 @@ th{font-size:11px;color:var(--mut);font-weight:600;text-align:center;padding:4px
 td{border-radius:8px;text-align:center;vertical-align:middle}
 .house{background:var(--card);border:1px solid var(--line);text-align:left;padding:6px;min-width:190px;position:sticky;left:0;z-index:2}
 .house img{width:100%;height:80px;object-fit:cover;border-radius:6px;background:linear-gradient(135deg,#b8d4e8,#e8dcc0);display:block}
-.areacol{background:#eef3f7;border:1px solid var(--line);font-size:12.5px;font-weight:650;min-width:104px;padding:6px}
+.areacol{background:var(--area);color:var(--ink);border:1px solid var(--line);font-size:12.5px;font-weight:650;min-width:104px;padding:6px}
 .overall{background:var(--ink);color:#fff;font-size:21px;font-weight:800;min-width:56px}
 .cell{min-width:62px;height:62px;cursor:pointer;padding:4px 2px}
 .cell .s{font-size:18px;font-weight:800;line-height:1}.cell .v{font-size:10.5px;margin-top:3px;opacity:.88}
@@ -43,7 +46,7 @@ td{border-radius:8px;text-align:center;vertical-align:middle}
 .c5,.c6{background:#f5d13d;color:#4a3b00}.c7,.c8{background:#9ed08a;color:#1d3a12}
 .c9,.c10{background:#2e9e4f;color:#fff}
 #map{height:70vh;margin:0 8px 16px;border-radius:12px;display:none}
-a{color:#0b62c4;text-decoration:none}
+a{color:var(--link);text-decoration:none}
 </style></head><body>
 <header><h1>🏡 FL Homes</h1>
 <div class="sub">10 dimensions, 1–10 each, overall = sum / 100 · 30 crawled Dec 25, 2026 + Anne's 2 · provisional, ? = estimate/unverified</div></header>
@@ -51,6 +54,7 @@ a{color:#0b62c4;text-decoration:none}
  <button id="tCompact" class="on" onclick="show('compact')">Compact</button>
  <button id="tTable" onclick="show('table')">Table</button>
  <button id="tMap" onclick="show('map')">Map</button>
+ <button id="tTheme" type="button" onclick="cycleTheme()" title="Theme: system / light / dark"></button>
 </div>
 <div class="filters">
  <label>Area <select id="fArea" onchange="render()"><option value="">All areas</option></select></label>
@@ -65,7 +69,7 @@ a{color:#0b62c4;text-decoration:none}
 </div>
 <div class="sub" style="padding:0 16px 4px">No flood zone = verified Zone X / outside high-risk only; unknown flood is hidden when checked. No HOA = $0/mo reported.</div>
 <div id="count"></div>
-<div class="sub" style="padding:0 16px 4px">Version v2 (photos + Belma filters, Dec 25, 2026) · <a href="versions/v1.html">Previous version v1</a> · design/scoring changes keep prior version linked for revert</div>
+<div class="sub" style="padding:0 16px 4px">Version v3 (dark/light mode, Dec 25, 2026) · <a href="versions/v1.html">Previous version v1</a> · design/scoring changes keep prior version linked for revert</div>
 <div id="compact"></div>
 <div class="wrap" id="tableWrap"><table id="tbl"></table></div>
 <div id="map"></div>
@@ -73,6 +77,9 @@ a{color:#0b62c4;text-decoration:none}
 <script>
 const DIMS=[["beach","Beach","Bch"],["life","Life","Life"],["space","Space","Spc"],["flood","Flood","Fld"],["insurance","Insur","Ins"],["roof","Roof","Roof"],["hoa","HOA","HOA"],["tax","Tax","Tax"],["price","Price","Prc"],["condition","Cond","Cnd"]];
 const HOUSES=__DATA__;
+function applyTheme(){var t=localStorage.getItem('flev-theme')||'auto';var d=t==='dark'||(t==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.dataset.theme=d?'dark':'light';document.getElementById('tTheme').textContent=t==='auto'?'◐ Auto':t==='dark'?'☾ Dark':'☀ Light';}
+function cycleTheme(){var t=localStorage.getItem('flev-theme')||'auto';var n=t==='auto'?'light':t==='light'?'dark':'auto';localStorage.setItem('flev-theme',n);applyTheme();}
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',applyTheme);applyTheme();
 const areas=[...new Set(HOUSES.map(h=>h.area))].sort();
 document.getElementById('fArea').innerHTML='<option value="">All areas</option>'+areas.map(a=>`<option>${a}</option>`).join('');
 document.getElementById('fDim').innerHTML='<option value="">Any</option>'+DIMS.map(d=>`<option value="${d[0]}">${d[1]}</option>`).join('');
