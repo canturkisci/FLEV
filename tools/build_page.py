@@ -34,6 +34,7 @@ for r in rows:
     out.append(h)
 out.sort(key=lambda x:-x['overall'])
 tpl=open(root/'tools/template.html').read()
-html=tpl.replace('__DATA__',json.dumps(out))
+maps_link=(root/'maps_link.txt').read_text().strip() if (root/'maps_link.txt').exists() else 'https://www.google.com/maps'
+html=tpl.replace('__DATA__',json.dumps(out)).replace('__MAPS_LINK__',maps_link)
 open(root/'index.html','w').write(html)
 print(f"built index.html with {len(out)} houses")
