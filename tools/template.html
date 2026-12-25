@@ -58,9 +58,14 @@ a{color:#0b62c4;text-decoration:none}
  <label>Max price <select id="fPrice" onchange="render()"><option value="600000">$600K</option><option value="450000">$450K</option><option value="500000">$500K</option><option value="550000">$550K</option></select></label>
  <label>Dimension <select id="fDim" onchange="render()"><option value="">Any</option></select></label>
  <label>at least <select id="fDimMin" onchange="render()"><option>7</option><option>8</option><option>9</option></select></label>
+ <label>Min beds <select id="fBeds" onchange="render()"><option value="0">Any</option><option value="1">1+</option><option value="2" selected>2+</option><option value="3">3+</option><option value="4">4+</option></select></label>
+ <label>Min baths <select id="fBaths" onchange="render()"><option value="0">Any</option><option value="1">1+</option><option value="2" selected>2+</option><option value="2.5">2.5+</option><option value="3">3+</option></select></label>
+ <label><input type="checkbox" id="fNoFlood" onchange="render()"> No flood zone</label>
+ <label><input type="checkbox" id="fNoHoa" onchange="render()"> No HOA</label>
 </div>
+<div class="sub" style="padding:0 16px 4px">No flood zone = verified Zone X / outside high-risk only; unknown flood is hidden when checked. No HOA = $0/mo reported.</div>
 <div id="count"></div>
-<div class="sub" style="padding:0 16px 4px">Version v1 (locked Dec 25, 2026) · <a href="versions/v1.html">Previous versions</a> · design/scoring changes keep prior version linked for revert</div>
+<div class="sub" style="padding:0 16px 4px">Version v2 (photos + Belma filters, Dec 25, 2026) · <a href="versions/v1.html">Previous version v1</a> · design/scoring changes keep prior version linked for revert</div>
 <div id="compact"></div>
 <div class="wrap" id="tableWrap"><table id="tbl"></table></div>
 <div id="map"></div>
@@ -73,14 +78,17 @@ document.getElementById('fArea').innerHTML='<option value="">All areas</option>'
 document.getElementById('fDim').innerHTML='<option value="">Any</option>'+DIMS.map(d=>`<option value="${d[0]}">${d[1]}</option>`).join('');
 function filtered(){
  const a=fArea.value,s=+fScore.value,p=+fPrice.value,d=fDim.value,dm=+fDimMin.value;
- return HOUSES.filter(h=>(!a||h.area===a)&&h.overall>=s&&h.priceNum<=p&&(!d||h.scores[d]>=dm));
+ return HOUSES.filter(h=>(!a||h.area===a)&&h.overall>=s&&h.priceNum<=p&&(!d||h.scores[d]>=dm)
+  &&(h.beds||0)>=+fBeds.value&&(h.baths||0)>=+fBaths.value
+  &&(!fNoFlood.checked||h.floodFree===true)
+  &&(!fNoHoa.checked||h.hoaMo===0));
 }
 function render(){
  const rows=filtered();
  count.textContent=rows.length+' of '+HOUSES.length+' houses';
  compact.innerHTML=rows.map(h=>{const i=HOUSES.indexOf(h);return `<div class="card">
   <div class="top" onclick="toggle(${i})">
-   ${h.photo?`<img class="thumb" src="${h.photo}" alt="">`:`<img class="thumb" alt="">`}
+   ${h.photo?`<img class="thumb" src="${h.photo}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">`:`<img class="thumb" alt="">`}
    <div><div class="addr">${h.addr}</div>
    <div class="meta">${h.area} · ${h.price} · ${h.actuals.space[0]}</div>
    <div class="meta"><a href="${h.url}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Listing ↗</a> ·
@@ -94,7 +102,7 @@ function render(){
   </div></div></div>`}).join('');
  tbl.innerHTML="<tr><th style='text-align:left'>House</th><th>Area</th><th>Score</th>"+DIMS.map(d=>`<th>${d[1]}</th>`).join("")+"</tr>"+
   rows.map(h=>{const i=HOUSES.indexOf(h);return `<tr>
-   <td class="house"><a href="${h.url}" target="_blank" rel="noopener">${h.photo?`<img src="${h.photo}" alt="">`:`<img alt="">`}
+   <td class="house"><a href="${h.url}" target="_blank" rel="noopener">${h.photo?`<img src="${h.photo}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">`:`<img alt="">`}
     <div class="addr">${h.addr}</div></a><div class="meta">${h.city} · <b>${h.price}</b></div></td>
    <td class="areacol">${h.area}</td><td class="overall">${h.overall}</td>`+
    DIMS.map(d=>`<td class="cell c${h.scores[d[0]]}" onclick="show('compact');toggle(${i},'${d[0]}',true)">
