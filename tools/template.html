@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FL Homes — Scorecard</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{--ink:#17202a;--mut:#5b6b7a;--line:#d9e1e8;--bg:#f7f9fb;--card:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,system-ui,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+header{padding:14px 16px 4px}h1{font-size:20px;margin:0}.sub{color:var(--mut);font-size:12.5px;margin-top:2px}
+.tabs,.filters{display:flex;gap:8px;padding:8px 12px;flex-wrap:wrap;align-items:center}
+.tabs button,.filters select{padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:13.5px}
+.tabs button.on{background:var(--ink);color:#fff}
+.filters label{font-size:12px;color:var(--mut)}
+#count{font-size:12.5px;color:var(--mut);padding:0 16px 6px}
+/* compact */
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:8px;padding:10px}
+.top{display:flex;gap:10px;align-items:center;cursor:pointer}
+.thumb{width:74px;height:56px;object-fit:cover;border-radius:8px;background:linear-gradient(135deg,#b8d4e8,#e8dcc0);flex:0 0 auto}
+.addr{font-size:14.5px;font-weight:700;line-height:1.25}.meta{font-size:12.5px;color:var(--mut)}
+.score{margin-left:auto;background:var(--ink);color:#fff;font-size:20px;font-weight:800;border-radius:10px;padding:8px 10px}
+.strip{display:grid;grid-template-columns:repeat(10,1fr);gap:3px;margin-top:9px}
+.mini{border-radius:7px;text-align:center;padding:5px 0 4px;cursor:pointer}
+.mini .l{font-size:8.5px;font-weight:700;letter-spacing:.02em;opacity:.85}
+.mini .s{font-size:16px;font-weight:800;line-height:1.1}
+.detail{display:none;margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
+.detail.open{display:block}
+.dgrid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.ditem{border:1px solid var(--line);border-radius:8px;padding:7px 9px;font-size:12.5px}
+.ditem.hl{outline:2px solid var(--ink)}
+.ditem b{font-size:13px}.ditem .v{color:var(--mut)}
+/* table */
+.wrap{overflow-x:auto;padding:0 8px 16px;display:none}
+table{border-collapse:separate;border-spacing:3px;min-width:1080px}
+th{font-size:11px;color:var(--mut);font-weight:600;text-align:center;padding:4px 2px}
+td{border-radius:8px;text-align:center;vertical-align:middle}
+.house{background:var(--card);border:1px solid var(--line);text-align:left;padding:6px;min-width:190px;position:sticky;left:0;z-index:2}
+.house img{width:100%;height:80px;object-fit:cover;border-radius:6px;background:linear-gradient(135deg,#b8d4e8,#e8dcc0);display:block}
+.areacol{background:#eef3f7;border:1px solid var(--line);font-size:12.5px;font-weight:650;min-width:104px;padding:6px}
+.overall{background:var(--ink);color:#fff;font-size:21px;font-weight:800;min-width:56px}
+.cell{min-width:62px;height:62px;cursor:pointer;padding:4px 2px}
+.cell .s{font-size:18px;font-weight:800;line-height:1}.cell .v{font-size:10.5px;margin-top:3px;opacity:.88}
+.c1,.c2,.c3{background:#e5484d;color:#fff}.c4{background:#f08c3c;color:#fff}
+.c5,.c6{background:#f5d13d;color:#4a3b00}.c7,.c8{background:#9ed08a;color:#1d3a12}
+.c9,.c10{background:#2e9e4f;color:#fff}
+#map{height:70vh;margin:0 8px 16px;border-radius:12px;display:none}
+a{color:#0b62c4;text-decoration:none}
+</style></head><body>
+<header><h1>🏡 FL Homes</h1>
+<div class="sub">10 dimensions, 1–10 each, overall = sum / 100 · 30 crawled Dec 25, 2026 + Anne's 2 · provisional, ? = estimate/unverified</div></header>
+<div class="tabs">
+ <button id="tCompact" class="on" onclick="show('compact')">Compact</button>
+ <button id="tTable" onclick="show('table')">Table</button>
+ <button id="tMap" onclick="show('map')">Map</button>
+</div>
+<div class="filters">
+ <label>Area <select id="fArea" onchange="render()"><option value="">All areas</option></select></label>
+ <label>Min score <select id="fScore" onchange="render()"><option value="0">Any</option><option>60</option><option>65</option><option>70</option></select></label>
+ <label>Max price <select id="fPrice" onchange="render()"><option value="600000">$600K</option><option value="450000">$450K</option><option value="500000">$500K</option><option value="550000">$550K</option></select></label>
+ <label>Dimension <select id="fDim" onchange="render()"><option value="">Any</option></select></label>
+ <label>at least <select id="fDimMin" onchange="render()"><option>7</option><option>8</option><option>9</option></select></label>
+</div>
+<div id="count"></div>
+<div id="compact"></div>
+<div class="wrap" id="tableWrap"><table id="tbl"></table></div>
+<div id="map"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const DIMS=[["beach","Beach","Bch"],["life","Life","Life"],["space","Space","Spc"],["flood","Flood","Fld"],["insurance","Insur","Ins"],["roof","Roof","Roof"],["hoa","HOA","HOA"],["tax","Tax","Tax"],["price","Price","Prc"],["condition","Cond","Cnd"]];
+const HOUSES=__DATA__;
+const areas=[...new Set(HOUSES.map(h=>h.area))].sort();
+document.getElementById('fArea').innerHTML='<option value="">All areas</option>'+areas.map(a=>`<option>${a}</option>`).join('');
+document.getElementById('fDim').innerHTML='<option value="">Any</option>'+DIMS.map(d=>`<option value="${d[0]}">${d[1]}</option>`).join('');
+function filtered(){
+ const a=fArea.value,s=+fScore.value,p=+fPrice.value,d=fDim.value,dm=+fDimMin.value;
+ return HOUSES.filter(h=>(!a||h.area===a)&&h.overall>=s&&h.priceNum<=p&&(!d||h.scores[d]>=dm));
+}
+function render(){
+ const rows=filtered();
+ count.textContent=rows.length+' of '+HOUSES.length+' houses';
+ compact.innerHTML=rows.map(h=>{const i=HOUSES.indexOf(h);return `<div class="card">
+  <div class="top" onclick="toggle(${i})">
+   ${h.photo?`<img class="thumb" src="${h.photo}" alt="">`:`<img class="thumb" alt="">`}
+   <div><div class="addr">${h.addr}</div>
+   <div class="meta">${h.area} · ${h.price} · ${h.actuals.space[0]}</div>
+   <div class="meta"><a href="${h.url}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Listing ↗</a> ·
+   <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(h.addr+' '+h.city)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Maps ↗</a></div></div>
+   <div class="score">${h.overall}</div></div>
+  <div class="strip">${DIMS.map(d=>`<div class="mini c${h.scores[d[0]]}" onclick="toggle(${i},'${d[0]}')">
+    <div class="l">${d[2]}</div><div class="s">${h.scores[d[0]]}</div></div>`).join('')}</div>
+  <div class="detail" id="det${i}"><div class="dgrid">
+   ${DIMS.map(d=>`<div class="ditem" id="di${i}-${d[0]}"><b>${d[1]} ${h.scores[d[0]]}/10</b> · ${h.actuals[d[0]][0]}
+     <div class="v">${h.actuals[d[0]][1]}</div></div>`).join('')}
+  </div></div></div>`}).join('');
+ tbl.innerHTML="<tr><th style='text-align:left'>House</th><th>Area</th><th>Score</th>"+DIMS.map(d=>`<th>${d[1]}</th>`).join("")+"</tr>"+
+  rows.map(h=>{const i=HOUSES.indexOf(h);return `<tr>
+   <td class="house"><a href="${h.url}" target="_blank" rel="noopener">${h.photo?`<img src="${h.photo}" alt="">`:`<img alt="">`}
+    <div class="addr">${h.addr}</div></a><div class="meta">${h.city} · <b>${h.price}</b></div></td>
+   <td class="areacol">${h.area}</td><td class="overall">${h.overall}</td>`+
+   DIMS.map(d=>`<td class="cell c${h.scores[d[0]]}" onclick="show('compact');toggle(${i},'${d[0]}',true)">
+     <div class="s">${h.scores[d[0]]}</div><div class="v">${h.actuals[d[0]][0]}</div></td>`).join("")+"</tr>"}).join('');
+}
+function toggle(i,k,force){
+ const el=document.getElementById('det'+i); if(!el)return;
+ const open=el.classList.contains('open');
+ document.querySelectorAll('.detail.open').forEach(e=>e.classList.remove('open'));
+ document.querySelectorAll('.ditem.hl').forEach(e=>e.classList.remove('hl'));
+ if(!open||force){el.classList.add('open');
+   if(k){const d=document.getElementById('di'+i+'-'+k); if(d)d.classList.add('hl');}
+   el.scrollIntoView({behavior:'smooth',block:'nearest'});}
+}
+let map=null;
+function show(v){
+ ['Compact','Table','Map'].forEach(t=>document.getElementById('t'+t).classList.toggle('on',t.toLowerCase()===v));
+ compact.style.display=v==='compact'?'block':'none';
+ tableWrap.style.display=v==='table'?'block':'none';
+ document.getElementById('map').style.display=v==='map'?'block':'none';
+ if(v==='map'&&!map){
+  map=L.map('map').setView([27.37,-82.48],11);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap'}).addTo(map);
+  HOUSES.filter(h=>h.lat&&h.lng).forEach(h=>{
+   const col=h.overall>=70?'#2e9e4f':h.overall>=55?'#f5d13d':'#e5484d';
+   L.circleMarker([h.lat,h.lng],{radius:13,color:'#fff',weight:2,fillColor:col,fillOpacity:.95}).addTo(map)
+    .bindPopup(`<b>${h.addr}</b><br>${h.area} · ${h.price}<br>Score <b>${h.overall}/100</b><br><a href="${h.url}" target="_blank">Listing ↗</a>`);
+  });
+ }
+ if(map)setTimeout(()=>map.invalidateSize(),50);
+}
+render();
+</script></body></html>

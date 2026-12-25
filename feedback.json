@@ -1,0 +1,4 @@
+{
+  "note": "Cano/Belma feedback per house, given in chat. Key = address. Fields: seen (date), verdict (love/like/meh/no), notes [], score_overrides {} with reason. Page shows verdict badge + notes; factual corrections update actuals/scores.",
+  "houses": {}
+}
