@@ -66,10 +66,11 @@ a{color:var(--link);text-decoration:none}
  <label>Min baths <select id="fBaths" onchange="render()"><option value="0">Any</option><option value="1">1+</option><option value="2" selected>2+</option><option value="2.5">2.5+</option><option value="3">3+</option></select></label>
  <label><input type="checkbox" id="fNoFlood" onchange="render()"> No flood zone</label>
  <label><input type="checkbox" id="fNoHoa" onchange="render()"> No HOA</label>
+ <label>Pool <select id="fPool" onchange="render()"><option value="">Any</option><option value="any">Any pool</option><option value="private">Private pool</option><option value="community">Community pool</option></select></label>
 </div>
 <div class="sub" style="padding:0 16px 4px">No flood zone = verified Zone X / outside high-risk only; unknown flood is hidden when checked. No HOA = $0/mo reported.</div>
 <div id="count"></div>
-<div class="sub" style="padding:0 16px 4px">Version v3 (dark/light mode, Dec 25, 2026) · <a href="versions/v1.html">Previous version v1</a> · design/scoring changes keep prior version linked for revert</div>
+<div class="sub" style="padding:0 16px 4px">Version v4 (pool filter, Dec 25, 2026) · <a href="versions/v1.html">Previous version v1</a> · design/scoring changes keep prior version linked for revert</div>
 <div id="compact"></div>
 <div class="wrap" id="tableWrap"><table id="tbl"></table></div>
 <div id="map"></div>
@@ -88,7 +89,8 @@ function filtered(){
  return HOUSES.filter(h=>(!a||h.area===a)&&h.overall>=s&&h.priceNum<=p&&(!d||h.scores[d]>=dm)
   &&(h.beds||0)>=+fBeds.value&&(h.baths||0)>=+fBaths.value
   &&(!fNoFlood.checked||h.floodFree===true)
-  &&(!fNoHoa.checked||h.hoaMo===0));
+  &&(!fNoHoa.checked||h.hoaMo===0)
+  &&(!fPool.value||(fPool.value==='any'?(h.pool==='private'||h.pool==='community'):h.pool===fPool.value)));
 }
 function render(){
  const rows=filtered();

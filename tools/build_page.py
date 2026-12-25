@@ -29,7 +29,7 @@ for r in rows:
        'url':r['listing_url'],'lat':r.get('lat'),'lng':r.get('lng'),'photo':r.get('photo_url') or '',
        'scores':{k:r['scores'][v] for k,v in keymap.items()},
        'actuals':{k:[short(k,r['actuals'].get(v),r), str(r['actuals'].get(v,''))+' | '+str(r.get('source_notes',''))] for k,v in keymap.items()},
-       'beds':r.get('beds'),'baths':r.get('baths'),
+       'beds':r.get('beds'),'baths':r.get('baths'),'pool':r.get('pool','unknown'),
        'hoaMo':(lambda m:int(m.group(1).replace(',','')) if m else None)(re.search(r'\$([\d,]+)/mo',str(r['actuals'].get('hoa_fees','')))),
        'floodFree':(True if re.match(r'^(X\b|X500|Outside high-risk)',str(r['actuals'].get('flood',''))) else False if re.match(r'^(AE|VE|A\b|V\b)',str(r['actuals'].get('flood',''))) else None),
        'feedback':fb}

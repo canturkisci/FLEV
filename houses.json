@@ -44,7 +44,8 @@
    "condition": "built 2018; detail in source_notes"
   },
   "source_notes": "MLS B26105494 Palms at Casey Key Active; HOA $440/qtr common areas, CDD unknown; prior rental history noted",
-  "rank": 1
+  "rank": 1,
+  "pool": "none"
  },
  {
   "address": "3200 Meadow Run Dr, Venice, FL 34293",
@@ -90,7 +91,8 @@
    "condition": "built 1986; detail in source_notes"
   },
   "source_notes": "MLS N6146184; cut $415K->$399K; sold 2025 $372K; HOA incl pool/grounds/private road; CDD unknown",
-  "rank": 2
+  "rank": 2,
+  "pool": "community"
  },
  {
   "address": "393 Palmaria Ct, Nokomis, FL 34275",
@@ -137,7 +139,8 @@
    "condition": "built 2022; detail in source_notes"
   },
   "source_notes": "MLS N6147092 active 2026-12-25; sold 2023 $495,259; HOA $599/qtr pool/spa/pickleball, no CDD stated",
-  "rank": 3
+  "rank": 3,
+  "pool": "community"
  },
  {
   "address": "714 Sarabay Rd #1, Osprey, FL 34229",
@@ -185,7 +188,8 @@
    "condition": "built 1975; detail in source_notes"
   },
   "source_notes": "MLS N6147109 listed 2026-12-23; no HOA/CDD stated; septic, 0.72 acre; current tax low, reset higher",
-  "rank": 4
+  "rank": 4,
+  "pool": "none"
  },
  {
   "address": "780 Fern Rd, Venice, FL 34293",
@@ -233,7 +237,8 @@
    "condition": "built 1981; detail in source_notes"
   },
   "source_notes": "MLS N6146854; no HOA/CDD/deed restrictions stated; current tax low, reset at ask will be higher; Zillow crawl 2026-12-21",
-  "rank": 5
+  "rank": 5,
+  "pool": "none"
  },
  {
   "address": "1341 Copperwood Dr, Osprey, FL 34229",
@@ -281,7 +286,8 @@
    "condition": "built 2005; detail in source_notes"
   },
   "source_notes": "MLS A4716711 Willowbend listed 2026-12-21; HOA incl all lawn/shrubbery, no CDD stated; tax reset higher",
-  "rank": 6
+  "rank": 6,
+  "pool": "community"
  },
  {
   "address": "3003 Gulf Gate Drive, Sarasota, FL 34231",
@@ -328,7 +334,8 @@
    "condition": "built 1965; detail in source_notes"
   },
   "source_notes": "MLS A4709439; listed 2026-10-15 $500K cut 2026-12-08; last sold 2013 $169K; tax 2025; Zillow crawl 2026-12-22",
-  "rank": 7
+  "rank": 7,
+  "pool": "none"
  },
  {
   "address": "6252 Donnington Court, Sarasota, FL 34238",
@@ -375,7 +382,8 @@
    "condition": "built 1999; detail in source_notes"
   },
   "source_notes": "MLS A4702976 Hamptons; $525K->$500K 2026-11-26; HOA $138/mo total incl master, no CDD; IDX updated 2026-12-25 Active; tax 2025",
-  "rank": 8
+  "rank": 8,
+  "pool": "community"
  },
  {
   "address": "254 Vinadio Blvd, Nokomis, FL 34275",
@@ -422,7 +430,8 @@
    "condition": "built 2023; detail in source_notes"
   },
   "source_notes": "MLS N6145661 Toscana Isles; $599,900->$565K; HOA $293/mo incl lawn/pool/reserves + CDD $2,207/yr",
-  "rank": 9
+  "rank": 9,
+  "pool": "community"
  },
  {
   "address": "635 Lehigh Rd, Venice, FL 34293",
@@ -470,7 +479,8 @@
    "condition": "built 1997; detail in source_notes"
   },
   "source_notes": "MLS O6465140 listed 2026-12-23; no HOA stated, CDD unknown; tax reset at ask higher",
-  "rank": 10
+  "rank": 10,
+  "pool": "private"
  },
  {
   "address": "2515 Clipper Ship Way, Sarasota, FL 34231",
@@ -517,7 +527,8 @@
    "condition": "built 1961; detail in source_notes"
   },
   "source_notes": "MLS A4715102 Active; no CDD per listing, $75/yr optional assoc conflict noted; tax 2025; flood panel 12115C0144G",
-  "rank": 11
+  "rank": 11,
+  "pool": "none"
  },
  {
   "address": "12704 Lateral Root Drive, Sarasota, FL 34238",
@@ -565,7 +576,8 @@
    "condition": "built 2021; detail in source_notes"
   },
   "source_notes": "MLS A4708679 Promenade Estates; listed 2026-10-07 $560K, cut 2026-11-22; last sale 2021 $441,275; Zillow crawl 2026-12-23, live status not verified; CDD unknown",
-  "rank": 12
+  "rank": 12,
+  "pool": "community"
  },
  {
   "address": "2456 Terry Ln, Sarasota, FL 34231",
@@ -613,7 +625,8 @@
    "condition": "built 1967; detail in source_notes"
   },
   "source_notes": "MLS A4711853 Gulf Gate Manor; Flood Factor 4/10 not FEMA; tax/CDD unknown",
-  "rank": 13
+  "rank": 13,
+  "pool": "none"
  },
  {
   "address": "8696 Ice Wine Street, Sarasota, FL 34238",
@@ -662,7 +675,8 @@
    "condition": "built 2019; detail in source_notes"
   },
   "source_notes": "MLS A4707588 townhouse Promenade; cut $10K 2026-11-30; HOA incl pool/clubhouse/gated; condo reserves/SIRS unknown; CDD unknown",
-  "rank": 14
+  "rank": 14,
+  "pool": "community"
  },
  {
   "address": "471 Oak Point Rd, Osprey, FL 34229",
@@ -709,7 +723,8 @@
    "condition": "built 1994; detail in source_notes"
   },
   "source_notes": "MLS A4712176 Blackburn Point Woods villa; $455K->$409,900; HOA $2,500/qtr incl lawn/paint/roof leak repairs/gutters/irrigation/roads",
-  "rank": 15
+  "rank": 15,
+  "pool": "community"
  },
  {
   "address": "2834 Concord St, Sarasota, FL 34231",
@@ -757,7 +772,8 @@
    "condition": "built 1971; detail in source_notes"
   },
   "source_notes": "MLS A4716704 pre-foreclosure AS-IS fixer pool home; Flood Factor 3/10 not FEMA; tax/CDD unknown",
-  "rank": 16
+  "rank": 16,
+  "pool": "private"
  },
  {
   "address": "7421 Fairlinks Ct, Sarasota, FL 34243",
@@ -800,7 +816,8 @@
   },
   "source_notes": "Anne Isci referral, FSBO, verify permits/roof papers",
   "overall": 61,
-  "rank": 17
+  "rank": 17,
+  "pool": "none"
  },
  {
   "address": "9089 Willow Brook Drive, Sarasota, FL 34238",
@@ -848,7 +865,8 @@
    "condition": "built 2001; detail in source_notes"
   },
   "source_notes": "MLS N6145435 Willowbrook gated; cuts $525K->$449K Sep-Nov 2026; HOA incl grounds/pool/private road; Zillow crawl 2026-12-21; CDD unknown",
-  "rank": 18
+  "rank": 18,
+  "pool": "community"
  },
  {
   "address": "662 N Jefferson Ave #6, Sarasota, FL 34237",
@@ -898,7 +916,8 @@
    "condition": "built 1981; detail in source_notes"
   },
   "source_notes": "MLS A4715679; 5 min downtown per listing; Flood Factor 1/10 not FEMA; tax/roof/reserves unknown",
-  "rank": 19
+  "rank": 19,
+  "pool": "none"
  },
  {
   "address": "3224 Kenmore Dr, Sarasota, FL 34231",
@@ -947,7 +966,8 @@
    "condition": "built 1967; detail in source_notes"
   },
   "source_notes": "MLS A4715555; Flood Factor 3/10 not FEMA; tax/roof/CDD unknown",
-  "rank": 20
+  "rank": 20,
+  "pool": "none"
  },
  {
   "address": "4360 Camino Madera, Sarasota, FL 34238",
@@ -995,7 +1015,8 @@
    "condition": "built 1988; detail in source_notes"
   },
   "source_notes": "MLS A4716221 Prestancia; active 2026-12-18; HOA $3,250/qtr total gated/golf/maintenance/pool; tax 2026 stated; CDD unknown",
-  "rank": 21
+  "rank": 21,
+  "pool": "community"
  },
  {
   "address": "1567 Burgos Drive, Sarasota, FL 34238",
@@ -1044,7 +1065,8 @@
    "condition": "built 2006; detail in source_notes"
   },
   "source_notes": "The Isles; Realtor crawl 2026-12-15, live status not verified; tax/flood/roof/DOM/CDD unknown",
-  "rank": 22
+  "rank": 22,
+  "pool": "private"
  },
  {
   "address": "4482 Cinnamon Drive #2407, Sarasota, FL 34238",
@@ -1094,7 +1116,8 @@
    "condition": "built 2005; detail in source_notes"
   },
   "source_notes": "MLS A4715974 Arielle coach home+den; Redfin crawl 2026-12-25; Flood Factor 1/10 not FEMA; tax/roof/reserves unknown",
-  "rank": 23
+  "rank": 23,
+  "pool": "community"
  },
  {
   "address": "1250 Deer Hollow Blvd, Sarasota, FL 34232",
@@ -1137,7 +1160,8 @@
   },
   "source_notes": "Anne Isci referral, FSBO",
   "overall": 54,
-  "rank": 24
+  "rank": 24,
+  "pool": "none"
  },
  {
   "address": "7028 Prosperity Circle #804, Sarasota, FL 34238",
@@ -1186,7 +1210,8 @@
    "condition": "built 2005; detail in source_notes"
   },
   "source_notes": "MLS A4714715 Arielle, turnkey furnished; HOA incl cable/pool/reserves/insurance/structure/grounds/sewer/trash/water, 2nd HOA unknown; reserves/SIRS unknown",
-  "rank": 25
+  "rank": 25,
+  "pool": "community"
  },
  {
   "address": "3388 Savage Rd, Sarasota, FL 34231",
@@ -1235,7 +1260,8 @@
    "condition": "built 1960; detail in source_notes"
   },
   "source_notes": "MLS C7534992 REO tri-level pool on pond; HOA N/A not confirmed $0; flood/CDD unknown; checked 2026-12-25",
-  "rank": 26
+  "rank": 26,
+  "pool": "private"
  },
  {
   "address": "5424 Cicerone Street #203, Sarasota, FL 34238",
@@ -1285,7 +1311,8 @@
    "condition": "built 2019; detail in source_notes"
   },
   "source_notes": "MLS A4715289 Esplanade 2bd+den furnished; Flood Factor 4/10 not FEMA; tax/roof/CDD/reserves unknown; fees may incl CDD/amenity",
-  "rank": 27
+  "rank": 27,
+  "pool": "community"
  },
  {
   "address": "995 Laguna Dr #305, Venice, FL 34285",
@@ -1333,7 +1360,8 @@
    "condition": "built 1974; detail in source_notes"
   },
   "source_notes": "MLS N6146015 Casa Seville 55+; cut $399K->$389K; sold 2021 $304,900; HOA incl pool/structure/grounds/sewer/trash/water; reserves/SIRS unknown",
-  "rank": 28
+  "rank": 28,
+  "pool": "community"
  },
  {
   "address": "750 N Tamiami Trl #1105, Sarasota, FL 34236",
@@ -1382,7 +1410,8 @@
    "condition": "built 2001; detail in source_notes"
   },
   "source_notes": "MLS A4713951 Renaissance; HOA incl guard/cable/reserves/insurance/internet/structure/grounds/sewer/trash/water; Flood Factor 6/10; reserves/SIRS unknown",
-  "rank": 29
+  "rank": 29,
+  "pool": "community"
  },
  {
   "address": "111 Clipper Way #111, Nokomis, FL 34275",
@@ -1431,7 +1460,8 @@
    "condition": "built 1969; detail in source_notes"
   },
   "source_notes": "MLS A4710471 Fairwinds Village 55+; sold 2020 $195K; HOA incl docking/cable/pool/reserves/insurance/grounds/sewer/water; SIRS unknown",
-  "rank": 30
+  "rank": 30,
+  "pool": "community"
  },
  {
   "address": "1350 Main St #1209, Sarasota, FL 34236",
@@ -1479,7 +1509,8 @@
    "condition": "built 2007; detail in source_notes"
   },
   "source_notes": "MLS A4713105; condo fee $2,739/qtr, no CDD per mirror; Flood Factor 9/10; reserves/SIRS/roof unknown",
-  "rank": 31
+  "rank": 31,
+  "pool": "community"
  },
  {
   "address": "825 S Osprey Ave #304, Sarasota, FL 34236",
@@ -1528,6 +1559,7 @@
    "condition": "built 1985; detail in source_notes"
   },
   "source_notes": "MLS A4714878 Central Park I; HOA incl cable/reserves/insurance/structure/grounds/sewer/trash/water; Flood Factor 8/10; SIRS unknown",
-  "rank": 32
+  "rank": 32,
+  "pool": "community"
  }
 ]
