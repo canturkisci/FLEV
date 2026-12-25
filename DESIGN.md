@@ -44,3 +44,8 @@ Cano direction Dec 25, 2026.
 - Filters planned and prototyped: Area, min overall, max price, dimension-at-least (e.g. Beach >= 7).
   Later: type house/condo, beds, HOA max, flood zone, sort by any dimension.
 - Map view unchanged.
+
+## LOCKED Dec 25, 2026 (Cano)
+Compact view (mobile default, heat strip, tap to expand) + separate Table view
+(Area 2nd column) + Map view. Ship it, iterate later. Filters: area, min score,
+max price, dimension-at-least.
