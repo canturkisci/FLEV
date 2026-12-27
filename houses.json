@@ -1,5 +1,53 @@
 [
  {
+  "actuals": {
+   "beach": "Manasota Beach <3 mi per listing; drive/parking unverified",
+   "condition": "built 2016; AC 2023, exterior paint 2025, LVP primary 2025 per prior listing (papers unverified)",
+   "daily_life": "Rapalo gated, Venice; ~6 mi Historic Downtown Venice, near Downtown Wellen per listing",
+   "flood": "X",
+   "hoa_fees": "$233/mo HOA ($700/qtr), no CDD; incl resort pool, gates, lawn/landscape per listing",
+   "insurance": "est. $3-5K/yr (estimate, not a quote); block stucco, hurricane shutters per listing",
+   "price_value": "$385,000 ask, $211/sqft, relisted Dec 26 2026; prior listing $454K then $395K pending Oct 2026, ask why it sat/returned",
+   "roof": "Shingle; 2022 per prior listing, papers unverified",
+   "space": "4 bd / 2 ba / 1821 sqft, house, built 2016, 2-car garage, screened lanai, fenced yard",
+   "tax": "$3663/yr current/reported; reset at ask may be higher, no homestead as second home"
+  },
+  "address": "24413 Bandoni Place, Venice, FL 34293",
+  "area": "Venice",
+  "baths": 2,
+  "beds": 4,
+  "date_checked": "2026-12-26",
+  "days_on_market": 1,
+  "lat": null,
+  "lng": null,
+  "listing_url": "https://www.sunnysarasotahomes.com/properties/listing/StellarMLS/A4717117/VENICE/24413-BANDONI-PLACE",
+  "overall": 72,
+  "photo_url": "https://photos.prod.cirrussystem.net/709/312b4b2350969f552bb275386cc37fb5/2504277558.jpeg",
+  "pool": "community",
+  "price": 385000,
+  "rank": 1,
+  "score_flags_question_mark": [
+   "insurance",
+   "roof"
+  ],
+  "scores": {
+   "beach": 7,
+   "condition": 8,
+   "daily_life": 6,
+   "flood": 9,
+   "hoa_fees": 6,
+   "insurance": 7,
+   "price_value": 7,
+   "roof": 8,
+   "space": 8,
+   "tax": 6
+  },
+  "source_notes": "MLS A4717117 Rapalo Active checked 2026-12-26 22:09 ET; $700/qtr HOA no CDD, Zone X per listing; prior MLS A4697643 $454K->$395K pending Oct 2026, verify why returned and roof/AC papers",
+  "sqft": 1821,
+  "type": "house",
+  "year_built": 2016
+ },
+ {
   "address": "4417 Conchfish Ln, Osprey, FL 34229",
   "area": "Osprey",
   "price": 550000,
@@ -44,7 +92,7 @@
    "condition": "built 2018; detail in source_notes"
   },
   "source_notes": "MLS B26105494 Palms at Casey Key Active; HOA $440/qtr common areas, CDD unknown; prior rental history noted",
-  "rank": 1,
+  "rank": 2,
   "pool": "none"
  },
  {
@@ -91,7 +139,7 @@
    "condition": "built 1986; detail in source_notes"
   },
   "source_notes": "MLS N6146184; cut $415K->$399K; sold 2025 $372K; HOA incl pool/grounds/private road; CDD unknown",
-  "rank": 2,
+  "rank": 3,
   "pool": "community"
  },
  {
@@ -139,7 +187,7 @@
    "condition": "built 2022; detail in source_notes"
   },
   "source_notes": "MLS N6147092 active 2026-12-25; sold 2023 $495,259; HOA $599/qtr pool/spa/pickleball, no CDD stated",
-  "rank": 3,
+  "rank": 4,
   "pool": "community"
  },
  {
@@ -188,7 +236,7 @@
    "condition": "built 1975; detail in source_notes"
   },
   "source_notes": "MLS N6147109 listed 2026-12-23; no HOA/CDD stated; septic, 0.72 acre; current tax low, reset higher",
-  "rank": 4,
+  "rank": 5,
   "pool": "none"
  },
  {
@@ -237,7 +285,7 @@
    "condition": "built 1981; detail in source_notes"
   },
   "source_notes": "MLS N6146854; no HOA/CDD/deed restrictions stated; current tax low, reset at ask will be higher; Zillow crawl 2026-12-21",
-  "rank": 5,
+  "rank": 6,
   "pool": "none"
  },
  {
@@ -286,7 +334,7 @@
    "condition": "built 2005; detail in source_notes"
   },
   "source_notes": "MLS A4716711 Willowbend listed 2026-12-21; HOA incl all lawn/shrubbery, no CDD stated; tax reset higher",
-  "rank": 6,
+  "rank": 7,
   "pool": "community"
  },
  {
@@ -334,7 +382,7 @@
    "condition": "built 1965; detail in source_notes"
   },
   "source_notes": "MLS A4709439; listed 2026-10-15 $500K cut 2026-12-08; last sold 2013 $169K; tax 2025; Zillow crawl 2026-12-22",
-  "rank": 7,
+  "rank": 8,
   "pool": "none"
  },
  {
@@ -382,7 +430,7 @@
    "condition": "built 1999; detail in source_notes"
   },
   "source_notes": "MLS A4702976 Hamptons; $525K->$500K 2026-11-26; HOA $138/mo total incl master, no CDD; IDX updated 2026-12-25 Active; tax 2025",
-  "rank": 8,
+  "rank": 9,
   "pool": "community"
  },
  {
@@ -430,7 +478,7 @@
    "condition": "built 2023; detail in source_notes"
   },
   "source_notes": "MLS N6145661 Toscana Isles; $599,900->$565K; HOA $293/mo incl lawn/pool/reserves + CDD $2,207/yr",
-  "rank": 9,
+  "rank": 10,
   "pool": "community"
  },
  {
@@ -479,7 +527,7 @@
    "condition": "built 1997; detail in source_notes"
   },
   "source_notes": "MLS O6465140 listed 2026-12-23; no HOA stated, CDD unknown; tax reset at ask higher",
-  "rank": 10,
+  "rank": 11,
   "pool": "private"
  },
  {
@@ -527,7 +575,7 @@
    "condition": "built 1961; detail in source_notes"
   },
   "source_notes": "MLS A4715102 Active; no CDD per listing, $75/yr optional assoc conflict noted; tax 2025; flood panel 12115C0144G",
-  "rank": 11,
+  "rank": 12,
   "pool": "none"
  },
  {
@@ -576,7 +624,7 @@
    "condition": "built 2021; detail in source_notes"
   },
   "source_notes": "MLS A4708679 Promenade Estates; listed 2026-10-07 $560K, cut 2026-11-22; last sale 2021 $441,275; Zillow crawl 2026-12-23, live status not verified; CDD unknown",
-  "rank": 12,
+  "rank": 13,
   "pool": "community"
  },
  {
@@ -625,7 +673,7 @@
    "condition": "built 1967; detail in source_notes"
   },
   "source_notes": "MLS A4711853 Gulf Gate Manor; Flood Factor 4/10 not FEMA; tax/CDD unknown",
-  "rank": 13,
+  "rank": 14,
   "pool": "none"
  },
  {
@@ -675,7 +723,7 @@
    "condition": "built 2019; detail in source_notes"
   },
   "source_notes": "MLS A4707588 townhouse Promenade; cut $10K 2026-11-30; HOA incl pool/clubhouse/gated; condo reserves/SIRS unknown; CDD unknown",
-  "rank": 14,
+  "rank": 15,
   "pool": "community"
  },
  {
@@ -723,7 +771,7 @@
    "condition": "built 1994; detail in source_notes"
   },
   "source_notes": "MLS A4712176 Blackburn Point Woods villa; $455K->$409,900; HOA $2,500/qtr incl lawn/paint/roof leak repairs/gutters/irrigation/roads",
-  "rank": 15,
+  "rank": 16,
   "pool": "community"
  },
  {
@@ -772,7 +820,7 @@
    "condition": "built 1971; detail in source_notes"
   },
   "source_notes": "MLS A4716704 pre-foreclosure AS-IS fixer pool home; Flood Factor 3/10 not FEMA; tax/CDD unknown",
-  "rank": 16,
+  "rank": 17,
   "pool": "private"
  },
  {
@@ -816,7 +864,7 @@
   },
   "source_notes": "Anne Isci referral, FSBO, verify permits/roof papers",
   "overall": 61,
-  "rank": 17,
+  "rank": 18,
   "pool": "none"
  },
  {
@@ -865,7 +913,7 @@
    "condition": "built 2001; detail in source_notes"
   },
   "source_notes": "MLS N6145435 Willowbrook gated; cuts $525K->$449K Sep-Nov 2026; HOA incl grounds/pool/private road; Zillow crawl 2026-12-21; CDD unknown",
-  "rank": 18,
+  "rank": 19,
   "pool": "community"
  },
  {
@@ -916,7 +964,7 @@
    "condition": "built 1981; detail in source_notes"
   },
   "source_notes": "MLS A4715679; 5 min downtown per listing; Flood Factor 1/10 not FEMA; tax/roof/reserves unknown",
-  "rank": 19,
+  "rank": 20,
   "pool": "none"
  },
  {
@@ -966,7 +1014,7 @@
    "condition": "built 1967; detail in source_notes"
   },
   "source_notes": "MLS A4715555; Flood Factor 3/10 not FEMA; tax/roof/CDD unknown",
-  "rank": 20,
+  "rank": 21,
   "pool": "none"
  },
  {
@@ -1015,7 +1063,7 @@
    "condition": "built 1988; detail in source_notes"
   },
   "source_notes": "MLS A4716221 Prestancia; active 2026-12-18; HOA $3,250/qtr total gated/golf/maintenance/pool; tax 2026 stated; CDD unknown",
-  "rank": 21,
+  "rank": 22,
   "pool": "community"
  },
  {
@@ -1065,7 +1113,7 @@
    "condition": "built 2006; detail in source_notes"
   },
   "source_notes": "The Isles; Realtor crawl 2026-12-15, live status not verified; tax/flood/roof/DOM/CDD unknown",
-  "rank": 22,
+  "rank": 23,
   "pool": "private"
  },
  {
@@ -1116,7 +1164,7 @@
    "condition": "built 2005; detail in source_notes"
   },
   "source_notes": "MLS A4715974 Arielle coach home+den; Redfin crawl 2026-12-25; Flood Factor 1/10 not FEMA; tax/roof/reserves unknown",
-  "rank": 23,
+  "rank": 24,
   "pool": "community"
  },
  {
@@ -1160,7 +1208,7 @@
   },
   "source_notes": "Anne Isci referral, FSBO",
   "overall": 54,
-  "rank": 24,
+  "rank": 25,
   "pool": "none"
  },
  {
@@ -1210,7 +1258,7 @@
    "condition": "built 2005; detail in source_notes"
   },
   "source_notes": "MLS A4714715 Arielle, turnkey furnished; HOA incl cable/pool/reserves/insurance/structure/grounds/sewer/trash/water, 2nd HOA unknown; reserves/SIRS unknown",
-  "rank": 25,
+  "rank": 26,
   "pool": "community"
  },
  {
@@ -1260,7 +1308,7 @@
    "condition": "built 1960; detail in source_notes"
   },
   "source_notes": "MLS C7534992 REO tri-level pool on pond; HOA N/A not confirmed $0; flood/CDD unknown; checked 2026-12-25",
-  "rank": 26,
+  "rank": 27,
   "pool": "private"
  },
  {
@@ -1311,7 +1359,7 @@
    "condition": "built 2019; detail in source_notes"
   },
   "source_notes": "MLS A4715289 Esplanade 2bd+den furnished; Flood Factor 4/10 not FEMA; tax/roof/CDD/reserves unknown; fees may incl CDD/amenity",
-  "rank": 27,
+  "rank": 28,
   "pool": "community"
  },
  {
@@ -1360,7 +1408,7 @@
    "condition": "built 1974; detail in source_notes"
   },
   "source_notes": "MLS N6146015 Casa Seville 55+; cut $399K->$389K; sold 2021 $304,900; HOA incl pool/structure/grounds/sewer/trash/water; reserves/SIRS unknown",
-  "rank": 28,
+  "rank": 29,
   "pool": "community"
  },
  {
@@ -1410,7 +1458,7 @@
    "condition": "built 2001; detail in source_notes"
   },
   "source_notes": "MLS A4713951 Renaissance; HOA incl guard/cable/reserves/insurance/internet/structure/grounds/sewer/trash/water; Flood Factor 6/10; reserves/SIRS unknown",
-  "rank": 29,
+  "rank": 30,
   "pool": "community"
  },
  {
@@ -1460,7 +1508,7 @@
    "condition": "built 1969; detail in source_notes"
   },
   "source_notes": "MLS A4710471 Fairwinds Village 55+; sold 2020 $195K; HOA incl docking/cable/pool/reserves/insurance/grounds/sewer/water; SIRS unknown",
-  "rank": 30,
+  "rank": 31,
   "pool": "community"
  },
  {
@@ -1509,7 +1557,7 @@
    "condition": "built 2007; detail in source_notes"
   },
   "source_notes": "MLS A4713105; condo fee $2,739/qtr, no CDD per mirror; Flood Factor 9/10; reserves/SIRS/roof unknown",
-  "rank": 31,
+  "rank": 32,
   "pool": "community"
  },
  {
@@ -1559,7 +1607,7 @@
    "condition": "built 1985; detail in source_notes"
   },
   "source_notes": "MLS A4714878 Central Park I; HOA incl cable/reserves/insurance/structure/grounds/sewer/trash/water; Flood Factor 8/10; SIRS unknown",
-  "rank": 32,
+  "rank": 33,
   "pool": "community"
  }
 ]
