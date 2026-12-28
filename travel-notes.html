@@ -53,11 +53,15 @@ function select(n,fly){
 }
 NOTES.forEach(function(x){
  var p=L.polygon(x.coords,{color:x.color,weight:2,fillColor:x.color,fillOpacity:.22}).addTo(map)
-   .bindPopup('<b>'+x.n+'. '+x.title+'</b><br>'+x.body);
+   .bindPopup(function(){var c=p.getBounds().getCenter();return '<b>'+x.n+'. '+x.title+'</b><br>'+x.body+'<br><a href="https://www.google.com/maps/search/?api=1&query='+c.lat+','+c.lng+'" target="_blank" rel="noopener">Google Maps ↗</a> · <a href="https://www.google.com/maps/dir/?api=1&destination='+c.lat+','+c.lng+'" target="_blank" rel="noopener">Directions ↗</a>';});
  p.on('click',function(){select(x.n,false);cards[x.n].scrollIntoView({behavior:'smooth',block:'center'});});
  polys[x.n]=p;
  var d=document.createElement('div');d.className='note';d.id='note-'+x.n;
- d.innerHTML='<span class="num">'+x.n+'</span><b>'+x.title+'</b><span class="tag" style="background:'+x.color+'">'+x.tag+'</span><p>'+x.date+'</p><p>'+x.body+'</p>';
+ var c=p.getBounds().getCenter();
+ var g='https://www.google.com/maps/search/?api=1&query='+c.lat+','+c.lng;
+ var gd='https://www.google.com/maps/dir/?api=1&destination='+c.lat+','+c.lng;
+ d.innerHTML='<span class="num">'+x.n+'</span><b>'+x.title+'</b><span class="tag" style="background:'+x.color+'">'+x.tag+'</span><p>'+x.date+'</p><p>'+x.body+'</p><p><a href="'+g+'" target="_blank" rel="noopener">Open in Google Maps ↗</a> · <a href="'+gd+'" target="_blank" rel="noopener">Directions ↗</a></p>';
+ d.querySelectorAll('a').forEach(function(a){a.onclick=function(e){e.stopPropagation();};});
  d.onclick=function(){select(x.n,true);window.scrollTo({top:0,behavior:'smooth'});};
  document.getElementById('notes').appendChild(d);cards[x.n]=d;
 });
