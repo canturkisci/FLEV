@@ -1,4 +1,34 @@
 {
-  "note": "Cano/Belma feedback per house, given in chat. Key = address. Fields: seen (date), verdict (love/like/meh/no), notes [], score_overrides {} with reason. Page shows verdict badge + notes; factual corrections update actuals/scores.",
-  "houses": {}
+ "note": "Cano/Belma feedback per house, given in chat. Key = address. Fields: seen (date), verdict (love/like/meh/no), notes [], score_overrides {} with reason. Page shows verdict badge + notes; factual corrections update actuals/scores.",
+ "houses": {},
+ "areas": {
+  "South of Arlington Park, above Webber St": {
+   "seen": "2026-12-28",
+   "verdict": "like",
+   "notes": [
+    "Decent streets, maybe $1M range (Cano, Loop 1)"
+   ]
+  },
+  "Gulf Gate": {
+   "seen": "2026-12-28",
+   "verdict": "like",
+   "notes": [
+    "Pretty good, decent place around $600K (Cano, Loop 1)"
+   ]
+  },
+  "South of Riverview High School": {
+   "seen": "2026-12-28",
+   "verdict": "like",
+   "notes": [
+    "Seemed nice and affordable (Cano, Loop 1)"
+   ]
+  },
+  "West of Tamiami Trail gated communities": {
+   "seen": "2026-12-28",
+   "verdict": "meh",
+   "notes": [
+    "Could not enter gated communities west of Trail (Cano, Loop 1)"
+   ]
+  }
+ }
 }
