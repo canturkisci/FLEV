@@ -9,7 +9,7 @@
   "year_built": 1984,
   "type": "Single family house",
   "pool": "private screened fiberglass pool, electric heat",
-  "photo_url": null,
+  "photo_url": "https://ssl.cdn-redfin.com/photo/118/midphoto/785/genMid.N6146785_2_0.jpg",
   "listing_url": "https://www.zillow.com/homedetails/1428-Roosevelt-Dr-Venice-FL-34293/47578310_zpid/",
   "days_on_market": 30,
   "date_checked": "2026-12-28",
@@ -153,7 +153,7 @@
   "year_built": 1960,
   "type": "house",
   "pool": "none",
-  "photo_url": null,
+  "photo_url": "https://ssl.cdn-redfin.com/photo/118/midphoto/667/genMid.A4715667_9_1.jpg",
   "listing_url": "https://www.ltrhomes.com/listing/2317-s-tuttle-ave-sarasota-fl-34239-825333704",
   "days_on_market": 14,
   "date_checked": "2026-12-28",
@@ -2036,54 +2036,6 @@
   "pool": "community"
  },
  {
-  "area": "Gulf Gate / South Sarasota",
-  "photo_url": null,
-  "date_checked": "2026-12-28",
-  "lat": null,
-  "lng": null,
-  "type": "house",
-  "address": "3274 Savage Road, Sarasota, FL 34231",
-  "price": 450000,
-  "beds": 2,
-  "baths": 2,
-  "sqft": 1486,
-  "year_built": 1971,
-  "pool": "none",
-  "listing_url": "https://www.zillow.com/homedetails/3274-Savage-Rd-Sarasota-FL-34231/47515317_zpid/",
-  "days_on_market": 123,
-  "scores": {
-   "beach": 7,
-   "daily_life": 7,
-   "space": 5,
-   "flood": 9,
-   "insurance": 4,
-   "roof": 1,
-   "hoa_fees": 10,
-   "tax": 7,
-   "price_value": 5,
-   "condition": 8
-  },
-  "actuals": {
-   "beach": "minutes to Siesta Key (listing)",
-   "daily_life": "Gulf Gate shops, Costco/Trader Joe's nearby",
-   "space": "2bd/2ba 1,486sf",
-   "flood": "FEMA Zone X unshaded (Zillow)",
-   "insurance": "est. unknown ?",
-   "roof": "unknown ?",
-   "hoa_fees": "none (Shadow Lakes)",
-   "tax": "$3,783 listed; reset ~$5.0K est.",
-   "price_value": "$303/sf, 123 DOM stale, was $575K Jul 2025",
-   "condition": "fully remodeled, impact windows, quartzite, Jacuzzi spa"
-  },
-  "score_flags_question_mark": [
-   "insurance",
-   "roof"
-  ],
-  "source_notes": "Zillow MLS A4703273 listed 8/27/2026 $459K. Spa yes, no pool. Long market history - negotiation leverage / ask why.",
-  "overall": 63,
-  "rank": 43
- },
- {
   "address": "8696 Ice Wine Street, Sarasota, FL 34238",
   "area": "Palmer Ranch",
   "price": 389900,
@@ -2130,7 +2082,7 @@
    "condition": "built 2019; detail in source_notes"
   },
   "source_notes": "MLS A4707588 townhouse Promenade; cut $10K 2026-11-30; HOA incl pool/clubhouse/gated; condo reserves/SIRS unknown; CDD unknown",
-  "rank": 44,
+  "rank": 43,
   "pool": "community"
  },
  {
@@ -2178,7 +2130,7 @@
    "condition": "built 1994; detail in source_notes"
   },
   "source_notes": "MLS A4712176 Blackburn Point Woods villa; $455K->$409,900; HOA $2,500/qtr incl lawn/paint/roof leak repairs/gutters/irrigation/roads",
-  "rank": 45,
+  "rank": 44,
   "pool": "community"
  },
  {
@@ -2227,7 +2179,7 @@
    "condition": "built 1971; detail in source_notes"
   },
   "source_notes": "MLS A4716704 pre-foreclosure AS-IS fixer pool home; Flood Factor 3/10 not FEMA; tax/CDD unknown",
-  "rank": 46,
+  "rank": 45,
   "pool": "private"
  },
  {
@@ -2271,7 +2223,7 @@
   },
   "source_notes": "Anne Isci referral, FSBO, verify permits/roof papers",
   "overall": 61,
-  "rank": 47,
+  "rank": 46,
   "pool": "none"
  },
  {
@@ -2321,7 +2273,7 @@
   ],
   "overall": 61,
   "source_notes": "Active MLS A4713693 listed 2026-12-07. Septic + well noted. Photo null.",
-  "rank": 48
+  "rank": 47
  },
  {
   "address": "1016 Beach Manor Cir #39, Venice, FL 34285",
@@ -2369,7 +2321,7 @@
   ],
   "overall": 60,
   "source_notes": "MLS N6147077, listed 2026-12-28 (0 DOM). 55+ senior community. Cheapest island entry with roof done; HOA $650 still >$600 anchor.",
-  "rank": 49
+  "rank": 48
  },
  {
   "address": "17420 Moonflower Drive #202, Venice, FL 34293",
@@ -2418,7 +2370,7 @@
   ],
   "overall": 60,
   "source_notes": "MLS TB8515793 Mattamy, active, price cut 2026-12-03. Cheapest Wellen entry / best $/sf, but HOA+CDD ~$700/mo on a $299K condo + long DOM = negotiate / verify fee stack in writing. Photo null (model-photo disclaimer).",
-  "rank": 50
+  "rank": 49
  },
  {
   "address": "696 Stillwater Court, Osprey, FL 34229",
@@ -2467,7 +2419,7 @@
   ],
   "overall": 59,
   "source_notes": "Redfin/Stellar A4714672, updated Dec 20 2026, 24 days on Redfin. Photo is verified direct Redfin kitchen image.",
-  "rank": 51
+  "rank": 50
  },
  {
   "address": "2000 Craft Ln, Sarasota, FL 34239",
@@ -2516,7 +2468,7 @@
   ],
   "overall": 58,
   "source_notes": "Stellar MLS A4699508 via LTR IDX active 2026-12-28, under contract Oct then back; photo null; main roof age unknown - conservative score.",
-  "rank": 52
+  "rank": 51
  },
  {
   "address": "2236 Alice Rd, Sarasota, FL 34231",
@@ -2565,7 +2517,7 @@
   ],
   "overall": 58,
   "source_notes": "Active MLS O6465082 listed 2026-12-23. No private pool. Photo not verified direct, null.",
-  "rank": 53
+  "rank": 52
  },
  {
   "address": "11283 Boundless Terrace, Venice, FL 34293",
@@ -2612,7 +2564,7 @@
   ],
   "overall": 58,
   "source_notes": "MLS N6144914, listed 2026-10-01, 88 DOM. Wellen's only 55+ neighborhood (Brightmore, Venice mailing/North Port city). HOA+CDD ~$686/mo is the trap line despite low price. Photo null (no verified direct).",
-  "rank": 54
+  "rank": 53
  },
  {
   "address": "9089 Willow Brook Drive, Sarasota, FL 34238",
@@ -2660,7 +2612,7 @@
    "condition": "built 2001; detail in source_notes"
   },
   "source_notes": "MLS N6145435 Willowbrook gated; cuts $525K->$449K Sep-Nov 2026; HOA incl grounds/pool/private road; Zillow crawl 2026-12-21; CDD unknown",
-  "rank": 55,
+  "rank": 54,
   "pool": "community"
  },
  {
@@ -2709,7 +2661,7 @@
   ],
   "overall": 57,
   "source_notes": "MLS N6146823, listed 2026-12-01. Island pick: beach/daily-life max, HOA is the deal-breaker line ($15,600/yr). Screened vs 550 W Flamingo #2 $550K HOA $1,217 and 512 W Venice #607 $419K 952sf HOA $760 55+.",
-  "rank": 56
+  "rank": 55
  },
  {
   "address": "9488 Hawksmoor Lane, Sarasota, FL 34238",
@@ -2760,7 +2712,7 @@
   ],
   "overall": 57,
   "source_notes": "Zillow/Stellar A4710653, updated Dec 24 2026; on market Oct 23. Second HOA amount not stated. No verified direct photo.",
-  "rank": 57
+  "rank": 56
  },
  {
   "address": "662 N Jefferson Ave #6, Sarasota, FL 34237",
@@ -2810,7 +2762,7 @@
    "condition": "built 1981; detail in source_notes"
   },
   "source_notes": "MLS A4715679; 5 min downtown per listing; Flood Factor 1/10 not FEMA; tax/roof/reserves unknown",
-  "rank": 58,
+  "rank": 57,
   "pool": "none"
  },
  {
@@ -2860,7 +2812,7 @@
    "condition": "built 1967; detail in source_notes"
   },
   "source_notes": "MLS A4715555; Flood Factor 3/10 not FEMA; tax/roof/CDD unknown",
-  "rank": 59,
+  "rank": 58,
   "pool": "none"
  },
  {
@@ -2909,7 +2861,7 @@
    "condition": "built 1988; detail in source_notes"
   },
   "source_notes": "MLS A4716221 Prestancia; active 2026-12-18; HOA $3,250/qtr total gated/golf/maintenance/pool; tax 2026 stated; CDD unknown",
-  "rank": 60,
+  "rank": 59,
   "pool": "community"
  },
  {
@@ -2959,7 +2911,7 @@
    "condition": "built 2006; detail in source_notes"
   },
   "source_notes": "The Isles; Realtor crawl 2026-12-15, live status not verified; tax/flood/roof/DOM/CDD unknown",
-  "rank": 61,
+  "rank": 60,
   "pool": "private"
  },
  {
@@ -3010,7 +2962,7 @@
    "condition": "built 2005; detail in source_notes"
   },
   "source_notes": "MLS A4715974 Arielle coach home+den; Redfin crawl 2026-12-25; Flood Factor 1/10 not FEMA; tax/roof/reserves unknown",
-  "rank": 62,
+  "rank": 61,
   "pool": "community"
  },
  {
@@ -3054,7 +3006,7 @@
   },
   "source_notes": "Anne Isci referral, FSBO",
   "overall": 54,
-  "rank": 63,
+  "rank": 62,
   "pool": "none"
  },
  {
@@ -3104,7 +3056,7 @@
    "condition": "built 2005; detail in source_notes"
   },
   "source_notes": "MLS A4714715 Arielle, turnkey furnished; HOA incl cable/pool/reserves/insurance/structure/grounds/sewer/trash/water, 2nd HOA unknown; reserves/SIRS unknown",
-  "rank": 64,
+  "rank": 63,
   "pool": "community"
  },
  {
@@ -3153,7 +3105,7 @@
   ],
   "overall": 52,
   "source_notes": "Active MLS A4715322 listed 2026-12-10, Landings Carriagehouse I. CONDO: reserves/milestone/SIRS unknown - must verify; escrow reserves mentioned in comparable Carriagehouse listings but adequacy unknown. Photo null.",
-  "rank": 65
+  "rank": 64
  },
  {
   "address": "3388 Savage Rd, Sarasota, FL 34231",
@@ -3202,7 +3154,7 @@
    "condition": "built 1960; detail in source_notes"
   },
   "source_notes": "MLS C7534992 REO tri-level pool on pond; HOA N/A not confirmed $0; flood/CDD unknown; checked 2026-12-25",
-  "rank": 66,
+  "rank": 65,
   "pool": "private"
  },
  {
@@ -3253,7 +3205,7 @@
    "condition": "built 2019; detail in source_notes"
   },
   "source_notes": "MLS A4715289 Esplanade 2bd+den furnished; Flood Factor 4/10 not FEMA; tax/roof/CDD/reserves unknown; fees may incl CDD/amenity",
-  "rank": 67,
+  "rank": 66,
   "pool": "community"
  },
  {
@@ -3302,7 +3254,7 @@
    "condition": "built 1974; detail in source_notes"
   },
   "source_notes": "MLS N6146015 Casa Seville 55+; cut $399K->$389K; sold 2021 $304,900; HOA incl pool/structure/grounds/sewer/trash/water; reserves/SIRS unknown",
-  "rank": 68,
+  "rank": 67,
   "pool": "community"
  },
  {
@@ -3352,7 +3304,7 @@
    "condition": "built 2001; detail in source_notes"
   },
   "source_notes": "MLS A4713951 Renaissance; HOA incl guard/cable/reserves/insurance/internet/structure/grounds/sewer/trash/water; Flood Factor 6/10; reserves/SIRS unknown",
-  "rank": 69,
+  "rank": 68,
   "pool": "community"
  },
  {
@@ -3402,7 +3354,7 @@
    "condition": "built 1969; detail in source_notes"
   },
   "source_notes": "MLS A4710471 Fairwinds Village 55+; sold 2020 $195K; HOA incl docking/cable/pool/reserves/insurance/grounds/sewer/water; SIRS unknown",
-  "rank": 70,
+  "rank": 69,
   "pool": "community"
  },
  {
@@ -3451,7 +3403,7 @@
    "condition": "built 2007; detail in source_notes"
   },
   "source_notes": "MLS A4713105; condo fee $2,739/qtr, no CDD per mirror; Flood Factor 9/10; reserves/SIRS/roof unknown",
-  "rank": 71,
+  "rank": 70,
   "pool": "community"
  },
  {
@@ -3501,7 +3453,7 @@
    "condition": "built 1985; detail in source_notes"
   },
   "source_notes": "MLS A4714878 Central Park I; HOA incl cable/reserves/insurance/structure/grounds/sewer/trash/water; Flood Factor 8/10; SIRS unknown",
-  "rank": 72,
+  "rank": 71,
   "pool": "community"
  }
 ]
