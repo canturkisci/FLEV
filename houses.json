@@ -334,7 +334,7 @@
    "condition": "built 2005; detail in source_notes"
   },
   "source_notes": "MLS A4716711 Willowbend listed 2026-12-21; HOA incl all lawn/shrubbery, no CDD stated; tax reset higher",
-  "rank": 7,
+  "rank": 8,
   "pool": "community"
  },
  {
@@ -382,7 +382,7 @@
    "condition": "built 1965; detail in source_notes"
   },
   "source_notes": "MLS A4709439; listed 2026-10-15 $500K cut 2026-12-08; last sold 2013 $169K; tax 2025; Zillow crawl 2026-12-22",
-  "rank": 8,
+  "rank": 9,
   "pool": "none"
  },
  {
@@ -430,7 +430,7 @@
    "condition": "built 1999; detail in source_notes"
   },
   "source_notes": "MLS A4702976 Hamptons; $525K->$500K 2026-11-26; HOA $138/mo total incl master, no CDD; IDX updated 2026-12-25 Active; tax 2025",
-  "rank": 9,
+  "rank": 10,
   "pool": "community"
  },
  {
@@ -478,7 +478,7 @@
    "condition": "built 2023; detail in source_notes"
   },
   "source_notes": "MLS N6145661 Toscana Isles; $599,900->$565K; HOA $293/mo incl lawn/pool/reserves + CDD $2,207/yr",
-  "rank": 10,
+  "rank": 11,
   "pool": "community"
  },
  {
@@ -527,7 +527,7 @@
    "condition": "built 1997; detail in source_notes"
   },
   "source_notes": "MLS O6465140 listed 2026-12-23; no HOA stated, CDD unknown; tax reset at ask higher",
-  "rank": 11,
+  "rank": 12,
   "pool": "private"
  },
  {
@@ -575,7 +575,7 @@
    "condition": "built 1961; detail in source_notes"
   },
   "source_notes": "MLS A4715102 Active; no CDD per listing, $75/yr optional assoc conflict noted; tax 2025; flood panel 12115C0144G",
-  "rank": 12,
+  "rank": 13,
   "pool": "none"
  },
  {
@@ -624,7 +624,7 @@
    "condition": "built 2021; detail in source_notes"
   },
   "source_notes": "MLS A4708679 Promenade Estates; listed 2026-10-07 $560K, cut 2026-11-22; last sale 2021 $441,275; Zillow crawl 2026-12-23, live status not verified; CDD unknown",
-  "rank": 13,
+  "rank": 14,
   "pool": "community"
  },
  {
@@ -673,7 +673,7 @@
    "condition": "built 1967; detail in source_notes"
   },
   "source_notes": "MLS A4711853 Gulf Gate Manor; Flood Factor 4/10 not FEMA; tax/CDD unknown",
-  "rank": 14,
+  "rank": 15,
   "pool": "none"
  },
  {
@@ -723,7 +723,7 @@
    "condition": "built 2019; detail in source_notes"
   },
   "source_notes": "MLS A4707588 townhouse Promenade; cut $10K 2026-11-30; HOA incl pool/clubhouse/gated; condo reserves/SIRS unknown; CDD unknown",
-  "rank": 16,
+  "rank": 17,
   "pool": "community"
  },
  {
@@ -771,7 +771,7 @@
    "condition": "built 1994; detail in source_notes"
   },
   "source_notes": "MLS A4712176 Blackburn Point Woods villa; $455K->$409,900; HOA $2,500/qtr incl lawn/paint/roof leak repairs/gutters/irrigation/roads",
-  "rank": 17,
+  "rank": 18,
   "pool": "community"
  },
  {
@@ -820,7 +820,7 @@
    "condition": "built 1971; detail in source_notes"
   },
   "source_notes": "MLS A4716704 pre-foreclosure AS-IS fixer pool home; Flood Factor 3/10 not FEMA; tax/CDD unknown",
-  "rank": 18,
+  "rank": 19,
   "pool": "private"
  },
  {
@@ -864,7 +864,7 @@
   },
   "source_notes": "Anne Isci referral, FSBO, verify permits/roof papers",
   "overall": 61,
-  "rank": 19,
+  "rank": 20,
   "pool": "none"
  },
  {
@@ -913,7 +913,7 @@
    "condition": "built 2001; detail in source_notes"
   },
   "source_notes": "MLS N6145435 Willowbrook gated; cuts $525K->$449K Sep-Nov 2026; HOA incl grounds/pool/private road; Zillow crawl 2026-12-21; CDD unknown",
-  "rank": 20,
+  "rank": 21,
   "pool": "community"
  },
  {
@@ -964,7 +964,7 @@
    "condition": "built 1981; detail in source_notes"
   },
   "source_notes": "MLS A4715679; 5 min downtown per listing; Flood Factor 1/10 not FEMA; tax/roof/reserves unknown",
-  "rank": 21,
+  "rank": 22,
   "pool": "none"
  },
  {
@@ -1014,7 +1014,7 @@
    "condition": "built 1967; detail in source_notes"
   },
   "source_notes": "MLS A4715555; Flood Factor 3/10 not FEMA; tax/roof/CDD unknown",
-  "rank": 22,
+  "rank": 23,
   "pool": "none"
  },
  {
@@ -1063,7 +1063,7 @@
    "condition": "built 1988; detail in source_notes"
   },
   "source_notes": "MLS A4716221 Prestancia; active 2026-12-18; HOA $3,250/qtr total gated/golf/maintenance/pool; tax 2026 stated; CDD unknown",
-  "rank": 23,
+  "rank": 24,
   "pool": "community"
  },
  {
@@ -1113,7 +1113,7 @@
    "condition": "built 2006; detail in source_notes"
   },
   "source_notes": "The Isles; Realtor crawl 2026-12-15, live status not verified; tax/flood/roof/DOM/CDD unknown",
-  "rank": 24,
+  "rank": 25,
   "pool": "private"
  },
  {
@@ -1164,7 +1164,7 @@
    "condition": "built 2005; detail in source_notes"
   },
   "source_notes": "MLS A4715974 Arielle coach home+den; Redfin crawl 2026-12-25; Flood Factor 1/10 not FEMA; tax/roof/reserves unknown",
-  "rank": 25,
+  "rank": 26,
   "pool": "community"
  },
  {
@@ -1208,7 +1208,7 @@
   },
   "source_notes": "Anne Isci referral, FSBO",
   "overall": 54,
-  "rank": 26,
+  "rank": 27,
   "pool": "none"
  },
  {
@@ -1258,7 +1258,7 @@
    "condition": "built 2005; detail in source_notes"
   },
   "source_notes": "MLS A4714715 Arielle, turnkey furnished; HOA incl cable/pool/reserves/insurance/structure/grounds/sewer/trash/water, 2nd HOA unknown; reserves/SIRS unknown",
-  "rank": 27,
+  "rank": 28,
   "pool": "community"
  },
  {
@@ -1308,7 +1308,7 @@
    "condition": "built 1960; detail in source_notes"
   },
   "source_notes": "MLS C7534992 REO tri-level pool on pond; HOA N/A not confirmed $0; flood/CDD unknown; checked 2026-12-25",
-  "rank": 28,
+  "rank": 29,
   "pool": "private"
  },
  {
@@ -1359,7 +1359,7 @@
    "condition": "built 2019; detail in source_notes"
   },
   "source_notes": "MLS A4715289 Esplanade 2bd+den furnished; Flood Factor 4/10 not FEMA; tax/roof/CDD/reserves unknown; fees may incl CDD/amenity",
-  "rank": 29,
+  "rank": 30,
   "pool": "community"
  },
  {
@@ -1408,7 +1408,7 @@
    "condition": "built 1974; detail in source_notes"
   },
   "source_notes": "MLS N6146015 Casa Seville 55+; cut $399K->$389K; sold 2021 $304,900; HOA incl pool/structure/grounds/sewer/trash/water; reserves/SIRS unknown",
-  "rank": 30,
+  "rank": 31,
   "pool": "community"
  },
  {
@@ -1458,7 +1458,7 @@
    "condition": "built 2001; detail in source_notes"
   },
   "source_notes": "MLS A4713951 Renaissance; HOA incl guard/cable/reserves/insurance/internet/structure/grounds/sewer/trash/water; Flood Factor 6/10; reserves/SIRS unknown",
-  "rank": 31,
+  "rank": 32,
   "pool": "community"
  },
  {
@@ -1508,7 +1508,7 @@
    "condition": "built 1969; detail in source_notes"
   },
   "source_notes": "MLS A4710471 Fairwinds Village 55+; sold 2020 $195K; HOA incl docking/cable/pool/reserves/insurance/grounds/sewer/water; SIRS unknown",
-  "rank": 32,
+  "rank": 33,
   "pool": "community"
  },
  {
@@ -1557,7 +1557,7 @@
    "condition": "built 2007; detail in source_notes"
   },
   "source_notes": "MLS A4713105; condo fee $2,739/qtr, no CDD per mirror; Flood Factor 9/10; reserves/SIRS/roof unknown",
-  "rank": 33,
+  "rank": 34,
   "pool": "community"
  },
  {
@@ -1607,7 +1607,7 @@
    "condition": "built 1985; detail in source_notes"
   },
   "source_notes": "MLS A4714878 Central Park I; HOA incl cable/reserves/insurance/structure/grounds/sewer/trash/water; Flood Factor 8/10; SIRS unknown",
-  "rank": 34,
+  "rank": 35,
   "pool": "community"
  },
  {
@@ -1657,7 +1657,57 @@
    "condition": "built 1992; renovated kitchen/baths, LVP, turnkey furnished per listing (claims unverified)"
   },
   "source_notes": "MLS N6147144 Waterford/Turnberry Place Active checked 2026-12-27 18:08 ET (was Coming Soon 17:08 run); new roof/impact windows claimed no year/papers, flood zone for this address unverified",
-  "rank": 15,
+  "rank": 16,
   "pool": "community"
+ },
+ {
+  "address": "4244 Corso Venetia Blvd, Venice, FL 34293",
+  "area": "Venice",
+  "price": 674000,
+  "beds": 3,
+  "baths": 2.5,
+  "sqft": 2560,
+  "type": "house",
+  "year_built": 2004,
+  "days_on_market": 0,
+  "listing_url": "https://www.redfin.com/FL/Venice/4244-Corso-Venetia-Blvd-34293/home/47838705",
+  "photo_url": "https://ssl.cdn-redfin.com/photo/118/midphoto/955/genMid.N6146955_8_0.jpg",
+  "lat": null,
+  "lng": null,
+  "date_checked": "2026-12-28",
+  "overall": 67,
+  "scores": {
+   "beach": 6,
+   "daily_life": 6,
+   "space": 9,
+   "flood": 7,
+   "insurance": 6,
+   "roof": 9,
+   "hoa_fees": 7,
+   "tax": 4,
+   "price_value": 5,
+   "condition": 8
+  },
+  "score_flags_question_mark": [
+   "flood",
+   "insurance",
+   "roof",
+   "tax"
+  ],
+  "actuals": {
+   "beach": "Manasota Beach near per listing; drive/parking unverified",
+   "daily_life": "Venetia gated, south Venice; near Historic Downtown Venice and Wellen Park per listing, drive times unverified",
+   "space": "3 bd / 2.5 ba / 2560 sqft, house, built 2004, private salt pool (2021), screened lanai, oversized garage",
+   "flood": "FEMA zone unverified; Redfin Flood Factor 1/10 minimal (not a zone)",
+   "insurance": "est. $5-7K/yr (estimate, not a quote); 2024 roof claimed, full hurricane shutters per listing",
+   "roof": "2024 roof per listing, papers unverified; material unverified",
+   "hoa_fees": "$200-209/mo HOA, no CDD; incl basic cable/internet, clubhouse/resort pool per listing",
+   "tax": "current tax unverified; reset at $674K ask likely higher, no homestead as second home",
+   "price_value": "$674,000 ask, $261/sqft, listed Dec 28 2026; above $600K default filter, within $1M scope",
+   "condition": "built 2004; pool/lanai 2021, AC 2019, kitchen 2019, baths updated 2021-2026 per listing"
+  },
+  "source_notes": "MLS N6146955 Venetia Active listed Dec 28 2026, checked Dec 28 15:08 ET run; flood zone/tax/roof papers unverified",
+  "pool": "private",
+  "rank": 7
  }
 ]
