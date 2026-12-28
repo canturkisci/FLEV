@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FLEV — Travel notes</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{--bg:#fff;--ink:#111;--mut:#666;--line:#ddd;--card:#f7f7f7}
+@media(prefers-color-scheme:dark){:root{--bg:#111;--ink:#eee;--mut:#aaa;--line:#333;--card:#1c1c1c}}
+body{font-family:system-ui,sans-serif;margin:0;background:var(--bg);color:var(--ink)}
+header{padding:14px 16px}h1{font-size:20px;margin:0 0 4px}p{margin:4px 0;color:var(--mut)}
+a{color:#2f7fd0}#map{height:55vh;position:sticky;top:0;z-index:1}
+.note{padding:12px 16px;border-top:1px solid var(--line);cursor:pointer}
+.note.active{background:var(--card);outline:2px solid #2f7fd0;outline-offset:-2px}
+.note b{font-size:16px}.tag{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;margin-left:6px;color:#fff}
+.num{display:inline-flex;width:24px;height:24px;border-radius:50%;background:#2f7fd0;color:#fff;align-items:center;justify-content:center;font-weight:700;margin-right:8px}
+</style></head>
+<body><header><h1>🏡 FLEV — Travel notes</h1>
+<p>Tap a note, the map area highlights. Tap an area, the note highlights. Rough polygons as driven, not parcel boundaries.<br>
+<a href="index.html">← FLEV houses</a> · <a href="sea-level.html">Sea-level slider</a></p></header>
+<div id="map"></div><div id="notes"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+var NOTES=[
+{n:1,title:'South of Arlington Park, above Webber St',tag:'decent',color:'#2e7d32',date:'Day 1, Mon Dec 28, 2026',
+ body:'East of Tamiami Trail, south of Arlington Park, north of Webber St. Nice streets. Cano estimate: maybe $1M range. Daily-life location is the draw, price is the problem.',
+ coords:[[27.302,-82.532],[27.302,-82.500],[27.286,-82.500],[27.286,-82.532]]},
+{n:2,title:'Gulf Gate',tag:'pretty good',color:'#43a047',date:'Day 1, Mon Dec 28, 2026',
+ body:'Decent place around $600K. Siesta 10-15 min, Gulf Gate Village, Zone X pockets, low/no HOA. Current #1 area on daily life.',
+ coords:[[27.262,-82.520],[27.262,-82.485],[27.238,-82.485],[27.238,-82.520]]},
+{n:3,title:'South of Riverview High School',tag:'nice + affordable',color:'#1565c0',date:'Day 1, Mon Dec 28, 2026',
+ body:'East of Trail, Proctor Rd area. Seemed nice and affordable. Sleeper area, needs crawl coverage and scoring.',
+ coords:[[27.278,-82.505],[27.278,-82.460],[27.258,-82.460],[27.258,-82.505]]},
+{n:4,title:'West of Tamiami Trail gated communities',tag:'no entry',color:'#b71c1c',date:'Day 1, Mon Dec 28, 2026',
+ body:'Landings / Oyster Bay side. Guard-gated, casual drive-by does not get in. In-budget there means condos/villas, HOA + flood are the traps.',
+ coords:[[27.295,-82.555],[27.295,-82.533],[27.245,-82.533],[27.245,-82.555]]},
+{n:5,title:'Osprey',tag:'not visited',color:'#616161',date:'Day 1, Mon Dec 28, 2026',
+ body:'Skipped Day 1. Cano prior: probably not at Gulf Gate level. Conchfish Ln still benchmark house, area demoted to value backup until seen.',
+ coords:[[27.220,-82.515],[27.220,-82.470],[27.185,-82.470],[27.185,-82.515]]},
+{n:6,title:'Venice',tag:'main event Tue',color:'#ef6c00',date:'Planned Tue Dec 29, 2026',
+ body:'Loop 2. Family optimistic. Test: Historic Downtown Venice town feel + Manasota/Nokomis beaches + Bandoni value vs Gulf Gate.',
+ coords:[[27.110,-82.470],[27.110,-82.400],[27.045,-82.400],[27.045,-82.470]]}
+];
+var map=L.map('map').setView([27.255,-82.515],12);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap'}).addTo(map);
+var polys={},cards={};
+function select(n,fly){
+ NOTES.forEach(function(x){
+  var on=x.n===n;
+  polys[x.n].setStyle({weight:on?4:2,fillOpacity:on?.45:.22});
+  cards[x.n].classList.toggle('active',on);
+ });
+ if(fly)map.fitBounds(polys[n].getBounds(),{padding:[30,30]});
+ polys[n].openPopup();
+ history.replaceState(null,'','#note-'+n);
+}
+NOTES.forEach(function(x){
+ var p=L.polygon(x.coords,{color:x.color,weight:2,fillColor:x.color,fillOpacity:.22}).addTo(map)
+   .bindPopup('<b>'+x.n+'. '+x.title+'</b><br>'+x.body);
+ p.on('click',function(){select(x.n,false);cards[x.n].scrollIntoView({behavior:'smooth',block:'center'});});
+ polys[x.n]=p;
+ var d=document.createElement('div');d.className='note';d.id='note-'+x.n;
+ d.innerHTML='<span class="num">'+x.n+'</span><b>'+x.title+'</b><span class="tag" style="background:'+x.color+'">'+x.tag+'</span><p>'+x.date+'</p><p>'+x.body+'</p>';
+ d.onclick=function(){select(x.n,true);window.scrollTo({top:0,behavior:'smooth'});};
+ document.getElementById('notes').appendChild(d);cards[x.n]=d;
+});
+var m=location.hash.match(/note-(\d+)/);if(m&&polys[m[1]])select(+m[1],true);
+</script></body></html>
