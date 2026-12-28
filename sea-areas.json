@@ -1,0 +1,149 @@
+{
+ "Siesta Key": {
+  "median_m": 1.7,
+  "p25_m": 1.1,
+  "p75_m": 3.9,
+  "flood2_pct": 60,
+  "flood5_pct": 86
+ },
+ "Lido/St Armands": {
+  "median_m": 1.3,
+  "p25_m": 0.8,
+  "p75_m": 1.9,
+  "flood2_pct": 83,
+  "flood5_pct": 97
+ },
+ "Downtown Sarasota": {
+  "median_m": 5.4,
+  "p25_m": 2.9,
+  "p75_m": 7.9,
+  "flood2_pct": 20,
+  "flood5_pct": 49
+ },
+ "Gulf Gate/South Sarasota": {
+  "median_m": 4.9,
+  "p25_m": 4.0,
+  "p75_m": 5.9,
+  "flood2_pct": 13,
+  "flood5_pct": 60
+ },
+ "Palmer Ranch": {
+  "median_m": 5.0,
+  "p25_m": 4.5,
+  "p75_m": 5.8,
+  "flood2_pct": 2,
+  "flood5_pct": 57
+ },
+ "Osprey": {
+  "median_m": 4.0,
+  "p25_m": 3.2,
+  "p75_m": 4.6,
+  "flood2_pct": 14,
+  "flood5_pct": 95
+ },
+ "Nokomis": {
+  "median_m": 2.7,
+  "p25_m": 1.8,
+  "p75_m": 3.5,
+  "flood2_pct": 37,
+  "flood5_pct": 99
+ },
+ "Venice island": {
+  "median_m": 3.4,
+  "p25_m": 1.9,
+  "p75_m": 4.2,
+  "flood2_pct": 29,
+  "flood5_pct": 97
+ },
+ "Venice mainland east (Jacaranda/Rapalo)": {
+  "median_m": 3.8,
+  "p25_m": 2.9,
+  "p75_m": 4.4,
+  "flood2_pct": 4,
+  "flood5_pct": 90
+ },
+ "Englewood": {
+  "median_m": 4.6,
+  "p25_m": 3.0,
+  "p75_m": 6.0,
+  "flood2_pct": 12,
+  "flood5_pct": 60
+ },
+ "North Port": {
+  "median_m": 4.1,
+  "p25_m": 2.7,
+  "p75_m": 6.0,
+  "flood2_pct": 13,
+  "flood5_pct": 66
+ },
+ "Lakewood Ranch south": {
+  "median_m": 12.0,
+  "p25_m": 9.0,
+  "p75_m": 14.5,
+  "flood2_pct": 0,
+  "flood5_pct": 3
+ },
+ "The Meadows/east Sarasota": {
+  "median_m": 8.9,
+  "p25_m": 7.7,
+  "p75_m": 10.3,
+  "flood2_pct": 0,
+  "flood5_pct": 0
+ },
+ "Fruitville/I-75 east": {
+  "median_m": 11.5,
+  "p25_m": 9.9,
+  "p75_m": 12.9,
+  "flood2_pct": 0,
+  "flood5_pct": 0
+ },
+ "Myakka area": {
+  "median_m": 7.7,
+  "p25_m": 5.1,
+  "p75_m": 9.6,
+  "flood2_pct": 0,
+  "flood5_pct": 26
+ },
+ "Casey Key": {
+  "median_m": 2.6,
+  "p25_m": 1.5,
+  "p75_m": 3.9,
+  "flood2_pct": 42,
+  "flood5_pct": 98
+ },
+ "Longboat Key south": {
+  "median_m": 2.8,
+  "p25_m": 1.3,
+  "p75_m": 4.4,
+  "flood2_pct": 44,
+  "flood5_pct": 84
+ },
+ "Port Charlotte": {
+  "median_m": 2.0,
+  "p25_m": 1.2,
+  "p75_m": 3.0,
+  "flood2_pct": 53,
+  "flood5_pct": 99
+ },
+ "Warm Mineral Springs": {
+  "median_m": 3.4,
+  "p25_m": 2.5,
+  "p75_m": 4.6,
+  "flood2_pct": 15,
+  "flood5_pct": 84
+ },
+ "Palm Aire/University": {
+  "median_m": 5.8,
+  "p25_m": 4.8,
+  "p75_m": 7.8,
+  "flood2_pct": 5,
+  "flood5_pct": 36
+ },
+ "Deer Hollow/north Sarasota": {
+  "median_m": 6.3,
+  "p25_m": 5.3,
+  "p75_m": 7.8,
+  "flood2_pct": 0,
+  "flood5_pct": 24
+ }
+}

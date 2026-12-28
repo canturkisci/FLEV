@@ -1,0 +1,113 @@
+{
+ "bounds": [
+  [
+   26.82407078047018,
+   -82.79296875
+  ],
+  [
+   27.60567082646545,
+   -82.08984375
+  ]
+ ],
+ "mhhw_offset_m": 0.3,
+ "zoom": 12,
+ "m_per_px": 34.0,
+ "scenarios": {
+  "2": {
+   "level_m": 2.3,
+   "newly_flooded_km2": 376.7,
+   "land_today_km2": 3366.2,
+   "pct_land_flooded": 11.2
+  },
+  "5": {
+   "level_m": 5.3,
+   "newly_flooded_km2": 1099.3,
+   "land_today_km2": 3366.2,
+   "pct_land_flooded": 32.7
+  }
+ },
+ "points": {
+  "Siesta Key beach": 1.4,
+  "St Armands Circle": 0.8,
+  "Downtown Sarasota bayfront": 1.3,
+  "Gulf Gate (3003 Gulf Gate Dr)": 4.1,
+  "Palmer Ranch (Clark Rd)": 6.4,
+  "Osprey (Blackburn Pt)": 0.3,
+  "Nokomis beach": 2.6,
+  "Venice island downtown": 3.6,
+  "Venice mainland (Jacaranda)": 4.3,
+  "Rapalo/Bandoni area Venice": 4.3,
+  "Englewood beach": 3.1,
+  "North Port (US-41)": 2.9,
+  "Lakewood Ranch south": 14.0,
+  "The Meadows Sarasota": 9.4,
+  "Fruitville east": 10.2,
+  "Myakka River State Park": 4.0,
+  "Casey Key": -0.0,
+  "Longboat Key": -0.0,
+  "Port Charlotte": 1.3,
+  "Warm Mineral Springs": 3.2
+ },
+ "houses": [
+  {
+   "address": "780 Fern Rd, Venice, FL 34293",
+   "area": "Venice",
+   "overall": 67,
+   "lat": 27.025019,
+   "lng": -82.407,
+   "elev_m": 2.9,
+   "flood_2m": false,
+   "flood_5m": true
+  },
+  {
+   "address": "3003 Gulf Gate Drive, Sarasota, FL 34231",
+   "area": "Gulf Gate / South Sarasota",
+   "overall": 66,
+   "lat": 27.255672,
+   "lng": -82.50512,
+   "elev_m": 4.1,
+   "flood_2m": false,
+   "flood_5m": true
+  },
+  {
+   "address": "12704 Lateral Root Drive, Sarasota, FL 34238",
+   "area": "Palmer Ranch",
+   "overall": 64,
+   "lat": 27.200686,
+   "lng": -82.45521,
+   "elev_m": 4.6,
+   "flood_2m": false,
+   "flood_5m": true
+  },
+  {
+   "address": "7421 Fairlinks Ct, Sarasota, FL 34243",
+   "area": "Palm Aire (Anne)",
+   "overall": 61,
+   "lat": 27.407974,
+   "lng": -82.48584,
+   "elev_m": 5.8,
+   "flood_2m": false,
+   "flood_5m": false
+  },
+  {
+   "address": "9089 Willow Brook Drive, Sarasota, FL 34238",
+   "area": "Palmer Ranch",
+   "overall": 57,
+   "lat": 27.217222,
+   "lng": -82.48734,
+   "elev_m": 4.4,
+   "flood_2m": false,
+   "flood_5m": true
+  },
+  {
+   "address": "1250 Deer Hollow Blvd, Sarasota, FL 34232",
+   "area": "Deer Hollow (Anne)",
+   "overall": 54,
+   "lat": 27.327946,
+   "lng": -82.47373,
+   "elev_m": 5.0,
+   "flood_2m": false,
+   "flood_5m": true
+  }
+ ]
+}
