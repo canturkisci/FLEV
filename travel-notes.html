@@ -70,7 +70,7 @@ NOTES.forEach(function(x){
  var c=p.getBounds().getCenter();
  var g='https://www.google.com/maps/search/?api=1&query='+c.lat+','+c.lng;
  var gd='https://www.google.com/maps/dir/?api=1&destination='+c.lat+','+c.lng;
- d.innerHTML='<span class="num">'+x.n+'</span><b>'+x.title+'</b><span class="tag" style="background:'+x.color+'">'+x.tag+'</span><p>'+x.date+'</p><p>'+x.body+'</p><p><a href="'+g+'" target="_blank" rel="noopener">Open in Google Maps ↗</a> · <a href="'+gd+'" target="_blank" rel="noopener">Directions ↗</a></p>';
+ d.innerHTML='<span class="num">'+x.n+'</span><b>'+x.title+'</b><span class="tag" style="background:'+x.color+'">'+x.tag+'</span><p>'+x.date+'</p><p>'+x.body+'</p>'+(x.muse?'<p><b>Muse notes</b> (researched Dec 28, 2026, estimates labeled): '+x.muse+'</p>':'')+'<p><a href="'+g+'" target="_blank" rel="noopener">Open in Google Maps ↗</a> · <a href="'+gd+'" target="_blank" rel="noopener">Directions ↗</a></p>';
  d.querySelectorAll('a').forEach(function(a){a.onclick=function(e){e.stopPropagation();};});
  d.onclick=function(){select(x.n,true);window.scrollTo({top:0,behavior:'smooth'});};
  document.getElementById('notes').appendChild(d);cards[x.n]=d;
