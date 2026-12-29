@@ -2,7 +2,7 @@
  {
   "address": "1428 Roosevelt Drive, Venice, FL 34293",
   "area": "Venice",
-  "price": 437500,
+  "price": 350000,
   "beds": 3,
   "baths": 2,
   "sqft": 2011,
@@ -12,7 +12,7 @@
   "photo_url": "https://ssl.cdn-redfin.com/photo/118/midphoto/785/genMid.N6146785_2_0.jpg",
   "listing_url": "https://www.zillow.com/homedetails/1428-Roosevelt-Dr-Venice-FL-34293/47578310_zpid/",
   "days_on_market": 30,
-  "date_checked": "2026-12-28",
+  "date_checked": "2026-12-29",
   "lat": null,
   "lng": null,
   "scores": {
@@ -24,7 +24,7 @@
    "roof": 7,
    "hoa_fees": 10,
    "tax": 8,
-   "price_value": 8,
+   "price_value": 10,
    "condition": 7
   },
   "actuals": {
@@ -36,14 +36,14 @@
    "roof": "New roof 2022",
    "hoa_fees": "$29/mo ($350/yr), no CDD",
    "tax": "$3,862/yr (2025); listing annual $3,556",
-   "price_value": "$218/sf pool home, price cut $12.5K 12/16",
+   "price_value": "$174/sf pool home; price cut $87.5K (20%) 12/29 to $350K (Zillow alert 16:21 ET)",
    "condition": "Move-in ready, LVP, AC 2023, septic"
   },
   "score_flags_question_mark": [
    "insurance"
   ],
-  "overall": 75,
-  "source_notes": "MLS N6146785, listed 2026-11-28/29, cumulative ~27-30 DOM. Best mainland value: space+pool+low HOA/tax+Flood X. Photo: no verified direct URL extracted, null.",
+  "overall": 77,
+  "source_notes": "MLS N6146785, listed 2026-11-28/29, cumulative ~27-30 DOM. Best mainland value: space+pool+low HOA/tax+Flood X. Photo: no verified direct URL extracted, null. Price cut $437,500->$350,000 on 2026-12-29 per Zillow alert; price_value 8->10, overall 75->77.",
   "rank": 1
  },
  {
@@ -190,7 +190,7 @@
   ],
   "overall": 72,
   "source_notes": "Stellar MLS A4715667 via LTR IDX active 2026-12-28; photo null (only floor-plan image in footnote); Tuttle Ave frontage/noise, insurance, tax reset, permits unverified.",
-  "rank": 5
+  "rank": 4
  },
  {
   "address": "5147 Layton Drive, Venice, FL 34293",
@@ -240,7 +240,7 @@
   ],
   "overall": 72,
   "source_notes": "MLS TB8577015, COMING SOON listed 2026-12-22/23 - verify active status before touring. East-of-town mainland (not Wellen). Flood X/AE is the key diligence item.",
-  "rank": 6
+  "rank": 5
  },
  {
   "address": "330 Crosby Court, Sarasota, FL 34237",
@@ -288,7 +288,7 @@
   ],
   "overall": 72,
   "source_notes": "IDX/Stellar A4714762 Active, last checked Dec 28 2026. Photo verified direct from listing page.",
-  "rank": 4
+  "rank": 6
  },
  {
   "address": "2733 Grove St, Sarasota, FL 34239",
@@ -479,7 +479,7 @@
    "condition": "built 1986; detail in source_notes"
   },
   "source_notes": "MLS N6146184; cut $415K->$399K; sold 2025 $372K; HOA incl pool/grounds/private road; CDD unknown",
-  "rank": 12,
+  "rank": 10,
   "pool": "community"
  },
  {
@@ -527,7 +527,7 @@
    "condition": "built 2022; detail in source_notes"
   },
   "source_notes": "MLS N6147092 active 2026-12-25; sold 2023 $495,259; HOA $599/qtr pool/spa/pickleball, no CDD stated",
-  "rank": 13,
+  "rank": 11,
   "pool": "community"
  },
  {
@@ -577,7 +577,7 @@
   ],
   "overall": 69,
   "source_notes": "Stellar MLS A4701591 via LTR IDX active 2026-12-28; photo null (no direct image footnote); stale despite cuts; insurance/tax/roof papers unverified.",
-  "rank": 14
+  "rank": 12
  },
  {
   "address": "2315 Riverwood Pines Dr, Sarasota, FL 34231",
@@ -625,7 +625,7 @@
   ],
   "overall": 69,
   "source_notes": "MLS A4695340 active, listed 2026-05-29, price cut 2026-11-25. South off Proctor Rd via Riverwood Ave. Photo not verified direct.",
-  "rank": 10
+  "rank": 13
  },
  {
   "address": "5720 Isanda Pl, Sarasota, FL 34231",
@@ -672,7 +672,7 @@
   ],
   "overall": 69,
   "source_notes": "MLS A4695097 active, listed 2026-05-29, cut 2026-12-10. Phillippi Gardens near Clark, south of Riverview HS. Photo not verified direct.",
-  "rank": 15
+  "rank": 14
  },
  {
   "address": "2629 Jamaica St, Sarasota, FL 34231",
@@ -720,7 +720,7 @@
   ],
   "overall": 69,
   "source_notes": "Active MLS A4709244 listed 2026-10-12, price cut 2026-12-21. Photo null.",
-  "rank": 11
+  "rank": 15
  },
  {
   "address": "4889 Sabal Lake Circle, Sarasota, FL 34238",
@@ -863,7 +863,7 @@
   ],
   "overall": 68,
   "source_notes": "MLS A4714637 active, listed 2026-11-30. South on Beneva from Proctor, then Plantation Dr. Septic noted. Photo not verified direct.",
-  "rank": 20
+  "rank": 18
  },
  {
   "address": "1598 Quail Lake Drive, Venice, FL 34293",
@@ -912,7 +912,7 @@
   ],
   "overall": 68,
   "source_notes": "MLS A4715347 Quail Lake Active checked 2026-12-29 01:08 ET; first seen ~Dec 13 coming soon, Active Dec 28; HOA $190/qtr, tax $3,403, roof Mar 2024, private pool; flood zone/HOA CDD/insurance unverified",
-  "rank": 18
+  "rank": 19
  },
  {
   "address": "714 Sarabay Rd #1, Osprey, FL 34229",
@@ -1060,7 +1060,7 @@
   },
   "source_notes": "MLS N6146955 Venetia Active listed Dec 28 2026, checked Dec 28 15:08 ET run; flood zone/tax/roof papers unverified",
   "pool": "private",
-  "rank": 24
+  "rank": 23
  },
  {
   "address": "2176 Calusa Lakes Boulevard, Nokomis, FL 34275",
@@ -1108,7 +1108,7 @@
   ],
   "overall": 67,
   "source_notes": "Zillow/Stellar A4715018, updated Dec 11 2026; listed Dec 4. No verified direct photo URL in fetched page.",
-  "rank": 23
+  "rank": 24
  },
  {
   "address": "1341 Copperwood Dr, Osprey, FL 34229",
@@ -1446,7 +1446,7 @@
   ],
   "overall": 65,
   "source_notes": "Stellar MLS A4709407 via LTR/Coldwell IDX active 2026-12-28 (list date conflicts Oct 8 vs Nov 16; DOM per LTR); photo null; insurance/tax reset unverified.",
-  "rank": 35
+  "rank": 32
  },
  {
   "address": "5372 Fox Run Rd, Sarasota, FL 34231",
@@ -1594,7 +1594,7 @@
   ],
   "overall": 65,
   "source_notes": "MLS A4717228 Sorrento East Active checked 2026-12-29 01:08 ET; HOA ~$150/yr no CDD, tax $5,004, private pool, brand-new roof claimed; FEMA zone/renovation papers unverified, Flood Factor 5/10",
-  "rank": 32
+  "rank": 35
  },
  {
   "address": "2515 Clipper Ship Way, Sarasota, FL 34231",
@@ -1690,7 +1690,7 @@
    "condition": "built 2021; detail in source_notes"
   },
   "source_notes": "MLS A4708679 Promenade Estates; listed 2026-10-07 $560K, cut 2026-11-22; last sale 2021 $441,275; Zillow crawl 2026-12-23, live status not verified; CDD unknown",
-  "rank": 43,
+  "rank": 37,
   "pool": "community"
  },
  {
@@ -1741,7 +1741,7 @@
   ],
   "overall": 64,
   "source_notes": "Stellar MLS A4717074 via LTR/Coldwell IDX active 2026-12-28, listed 2026-12-25; photo null; roof/condition are key unknowns - conservative scores.",
-  "rank": 41
+  "rank": 38
  },
  {
   "area": "Gulf Gate / South Sarasota",
@@ -1839,7 +1839,7 @@
   ],
   "source_notes": "MLS A4708273 Palm Lakes, listed 10/2/2026 $475K. Private pool: No per MLS.",
   "overall": 64,
-  "rank": 37
+  "rank": 40
  },
  {
   "area": "Gulf Gate / South Sarasota",
@@ -1888,7 +1888,7 @@
   ],
   "source_notes": "Zillow MLS A4709847 listed 10/22/2026. Assumable 5.125% claimed in listing - verify. No pool mentioned.",
   "overall": 64,
-  "rank": 38
+  "rank": 41
  },
  {
   "address": "3274 Savage Rd, Sarasota, FL 34231",
@@ -1936,7 +1936,7 @@
   ],
   "overall": 64,
   "source_notes": "MLS A4703273 active, listed 2026-08-27. Shadow Lakes/Gulf Gate south of Proctor, east of Tamiami. Distinct from existing 3388 Savage Rd. Photo not verified direct.",
-  "rank": 40
+  "rank": 42
  },
  {
   "address": "17816 Stillness Court, Venice, FL 34293",
@@ -1985,7 +1985,7 @@
   ],
   "overall": 64,
   "source_notes": "MLS TB8575568 Mattamy, listed 2026-12-16. Wellen new-build pick. HOA+CDD: $439+$88+CDD? - get written CDD + full-tax estimate; do not budget on $2,466. Photos may be model, photo null.",
-  "rank": 44
+  "rank": 43
  },
  {
   "address": "2231 Lakewood Terrace, Nokomis, FL 34275",
@@ -2034,7 +2034,7 @@
   ],
   "overall": 64,
   "source_notes": "Zillow/Stellar O6451080, updated Dec 19 2026; on market Oct 20. Tax discrepancy noted. No verified direct photo.",
-  "rank": 42
+  "rank": 44
  },
  {
   "address": "2456 Terry Ln, Sarasota, FL 34231",
@@ -2323,7 +2323,7 @@
   },
   "source_notes": "Anne Isci referral, FSBO, verify permits/roof papers",
   "overall": 61,
-  "rank": 51,
+  "rank": 50,
   "pool": "none"
  },
  {
@@ -2373,7 +2373,7 @@
   ],
   "overall": 61,
   "source_notes": "Active MLS A4713693 listed 2026-12-07. Septic + well noted. Photo null.",
-  "rank": 50
+  "rank": 51
  },
  {
   "address": "1016 Beach Manor Cir #39, Venice, FL 34285",
@@ -2568,7 +2568,7 @@
   ],
   "overall": 58,
   "source_notes": "Stellar MLS A4699508 via LTR IDX active 2026-12-28, under contract Oct then back; photo null; main roof age unknown - conservative score.",
-  "rank": 56
+  "rank": 55
  },
  {
   "address": "2236 Alice Rd, Sarasota, FL 34231",
@@ -2617,7 +2617,7 @@
   ],
   "overall": 58,
   "source_notes": "Active MLS O6465082 listed 2026-12-23. No private pool. Photo not verified direct, null.",
-  "rank": 55
+  "rank": 56
  },
  {
   "address": "11283 Boundless Terrace, Venice, FL 34293",
@@ -2712,7 +2712,7 @@
    "condition": "built 2001; detail in source_notes"
   },
   "source_notes": "MLS N6145435 Willowbrook gated; cuts $525K->$449K Sep-Nov 2026; HOA incl grounds/pool/private road; Zillow crawl 2026-12-21; CDD unknown",
-  "rank": 59,
+  "rank": 58,
   "pool": "community"
  },
  {
@@ -2761,7 +2761,7 @@
   ],
   "overall": 57,
   "source_notes": "MLS N6146823, listed 2026-12-01. Island pick: beach/daily-life max, HOA is the deal-breaker line ($15,600/yr). Screened vs 550 W Flamingo #2 $550K HOA $1,217 and 512 W Venice #607 $419K 952sf HOA $760 55+.",
-  "rank": 58
+  "rank": 59
  },
  {
   "address": "9488 Hawksmoor Lane, Sarasota, FL 34238",
@@ -3605,7 +3605,7 @@
   ],
   "overall": 68,
   "source_notes": "MLS A4717243 Pinebrook South Active checked 2026-12-29 13:08 ET; HOA $563/yr no CDD, tax $5,472, community pool, roof/HVAC 2024 claimed, Flood Zone X claimed; papers unverified",
-  "rank": 19
+  "rank": 20
  },
  {
   "address": "874 Morgan Towne Way, Venice, FL 34292",
