@@ -1,6 +1,21 @@
 {
  "note": "Cano/Belma feedback per house, given in chat. Key = address. Fields: seen (date), verdict (love/like/meh/no), notes [], score_overrides {} with reason. Page shows verdict badge + notes; factual corrections update actuals/scores.",
- "houses": {},
+ "houses": {
+  "1428 Roosevelt Drive, Venice, FL 34293": {
+   "seen": "2026-12-29",
+   "verdict": "like",
+   "notes": [
+    "Better property from outside vs Bandoni (Cano)"
+   ]
+  },
+  "24413 Bandoni Place, Venice, FL 34293": {
+   "seen": "2026-12-29",
+   "verdict": "like",
+   "notes": [
+    "Drove in, no guard, nicer area, Roosevelt better outside (Cano)"
+   ]
+  }
+ },
  "areas": {
   "South of Arlington Park, above Webber St": {
    "seen": "2026-12-28",
@@ -36,6 +51,27 @@
    "notes": [
     "Onur confirmed: pick-a-model new construction, tiki-taki houses next to each other (Cano)",
     "Vicenza complex, same place as 393 Palmaria Ct"
+   ]
+  },
+  "Venice": {
+   "seen": "2026-12-29",
+   "verdict": "love",
+   "notes": [
+    "Top choice, Ridgewood-like downtown, nicer than Siesta, walkable houses under $1M, Golden Beach area great (Cano)"
+   ]
+  },
+  "Nokomis Beach": {
+   "seen": "2026-12-29",
+   "verdict": "like",
+   "notes": [
+    "Nice beach, not much housing/downtown (Cano)"
+   ]
+  },
+  "South Venice": {
+   "seen": "2026-12-29",
+   "verdict": "meh",
+   "notes": [
+    "Cheaper, isolated/rundown in areas; Roosevelt/Bandoni gated no guard, nicer (Cano)"
    ]
   }
  }
