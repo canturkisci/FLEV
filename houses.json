@@ -1844,12 +1844,12 @@
  {
   "area": "Gulf Gate / South Sarasota",
   "photo_url": null,
-  "date_checked": "2026-12-28",
+  "date_checked": "2026-12-31",
   "lat": null,
   "lng": null,
   "type": "house",
   "address": "6821 Anchor Way, Sarasota, FL 34231",
-  "price": 429000,
+  "price": 410000,
   "beds": 2,
   "baths": 2,
   "sqft": 1439,
@@ -1878,7 +1878,7 @@
    "roof": "'newer roof', age unspecified ?",
    "hoa_fees": "no mandatory dues, no CDD",
    "tax": "$3,884 listed; reset ~$4.7K est.",
-   "price_value": "$298/sf, cut $470K->$429K",
+   "price_value": "$285/sf, cut $470K->$429K->$410K (Dec 31)",
    "condition": "beautifully updated, move-in ready, HVAC 6yr"
   },
   "score_flags_question_mark": [
@@ -1886,7 +1886,7 @@
    "insurance",
    "roof"
   ],
-  "source_notes": "Zillow MLS A4709847 listed 10/22/2026. Assumable 5.125% claimed in listing - verify. No pool mentioned.",
+  "source_notes": "Zillow MLS A4709847 listed 10/22/2026. Assumable 5.125% claimed in listing - verify. No pool mentioned. Price cut to $410K Dec 31, 2026 (Zillow alert 17:47 ET).",
   "overall": 64,
   "rank": 42
  },
