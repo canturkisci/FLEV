@@ -2766,7 +2766,7 @@
  {
   "address": "9488 Hawksmoor Lane, Sarasota, FL 34238",
   "area": "Palmer Ranch",
-  "price": 659900,
+  "price": 639900,
   "beds": 4,
   "baths": 3.5,
   "sqft": 2640,
@@ -2800,7 +2800,7 @@
    "roof": "Roof age ? (shingle)",
    "hoa_fees": "$142/mo + Palmer Ranch master HOA ?",
    "tax": "$4,497/yr",
-   "price_value": "$250/sqft, $20K cut Nov 10",
+   "price_value": "$242/sqft, $20K cut Jan 1 2027 (was $659,900)",
    "condition": "Priced for cosmetic updates; spa, no private pool stated"
   },
   "score_flags_question_mark": [
